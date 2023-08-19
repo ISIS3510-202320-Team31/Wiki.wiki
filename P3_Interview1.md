@@ -1,6 +1,4 @@
-# Uniandes Groups Interview
-
-[Link to Uniandes Financial Organization Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EdwwcH05qrlFi6VXVnovWoABT0GT0ZqsC8nC6o-VAI6ESg?e=A5GcJP)
+# Uniandes Financial Organization Interview
 
 ## Mobile Interview (Uniandes Financial Organization)
 
