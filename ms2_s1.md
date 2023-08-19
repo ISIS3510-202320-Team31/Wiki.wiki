@@ -3,7 +3,7 @@
 ## 1. Selected problems from the O1 (padlet) activity
 
 * Problem 1: 
-* Problem 2:
+* Problem 2: The issue we aimed to tackle pertains to the establishment of university-based groups. These groups hold significant value for activities such as studying, recreational pursuits, dance, and sports practice. However, the process of forming these groups within the university context often proves to be challenging, yet it has the potential to be more streamlined. Facilitating the creation of such groups would offer individuals with akin interests the opportunity to interact, fostering social connections and enabling them to forge relationships with those who share their hobbies.
 * Problem 3:
 * Problem 4:
 
