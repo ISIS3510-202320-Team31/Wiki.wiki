@@ -4,7 +4,7 @@
 
 * Problem 1: 
 * Problem 2: The issue we aimed to tackle pertains to the establishment of university-based groups. These groups hold significant value for activities such as studying, recreational pursuits, dance, and sports practice. However, the process of forming these groups within the university context often proves to be challenging, yet it has the potential to be more streamlined. Facilitating the creation of such groups would offer individuals with akin interests the opportunity to interact, fostering social connections and enabling them to forge relationships with those who share their hobbies.
-* Problem 3:
+* Problem 3: The underlying problem is the inefficient financial management and lack of control in handling money by students. This includes the inability to keep an accurate record of their expenses, difficulties in setting and maintaining budgets, a lack of understanding of basic financial principles, and the need for an effective tool to organize and monitor their daily financial transactions. This situation can lead to debt issues, high levels of financial stress, and less informed economic decision-making.
 * Problem 4:
 
 ## 2. Interview structure of every member and selected problem
@@ -22,7 +22,7 @@
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_3_Daniel)
 * [Cristian Armando Sanchez Ocampo - Problem 2](MS2_3_Cristian)
 * [Luccas Rojas Becerra - Problem 2](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/Ed_7a4ZJycxEsOrh_5XNMYsBZVp7bqt2xKCnk1OWz9is6Q?e=ElYu3S)
-* [Laura Vanessa Martinez Prieto - Problem 3](MS2_3_Vanessa)
+* [Laura Vanessa Martinez Prieto - Problem 3](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EdwwcH05qrlFi6VXVnovWoABT0GT0ZqsC8nC6o-VAI6ESg?e=A5GcJP)
 * [Nicolas Enrique Rueda Rincón - Problem 4](MS2_3_Nicolas)
 
 ## 4. Complete situations of each interview
