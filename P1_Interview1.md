@@ -1,4 +1,5 @@
 Mobile Interview Questions (WikiAndes)
+
 ### Step 1
 Present yourself and state the purpose of the survey.
 
@@ -7,9 +8,9 @@ Explain data handling and the format; if necessary, participants can sign it.
 
 ### Step 3: Questions
 
-#### Questions
+# Questions
 
-**Understanding details about the interviewee's experience in finding university-related information (Problem 1):**
+## Understanding details about the interviewee's experience in finding university-related information (Problem 1):
 
 - Did you find it challenging to locate specific information when you first entered the university?
  
@@ -30,18 +31,20 @@ Explain data handling and the format; if necessary, participants can sign it.
  
 > Aims to discover known channels or means for information search.
 
-**Understanding interviewee's opinions and experiences regarding university events and initiatives (Problem 2):**
+### Understanding the interviewee's opinions and experiences regarding university events and initiatives (Problem 2):
 
 - Have you attended any university events?
   - Yes: How did you find out about them?
   - No: Are you aware of any initiatives?
-  - Aims to determine event attendance and provide context for subsequent questions.
+
+> Aims to determine event attendance and provide context for subsequent questions.
 
 - Have you ever wanted to attend a university event but couldn't because you found out too late (or for any other reason)?
-  - Aims to understand reasons for non-attendance at events.
+
+> Aims to understand reasons for non-attendance at events.
 
 - Do you believe word-of-mouth is more effective than the university's own channels for promoting events?
-  - Aims to reevaluate the situation and determine if the issue is comparable to the effectiveness of word-of-mouth.
+ Aims to reevaluate the situation and determine if the issue is comparable to the effectiveness of word-of-mouth.
 
 - Are you involved in any university initiatives?
   - Yes: How did you find out about them?
