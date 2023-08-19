@@ -4,10 +4,10 @@
 - [Contract](contract)
 ---
 - [Sprint 1](sprint1)
-  - [MS1](sprint1/ms1)
-  - [MS2](sprint1/ms2)
-  - [MS3](sprint1/ms3)
-  - [MS4](sprint1/ms4)
+  - [MS1](ms1_s1)
+  - [MS2](ms2_s1)
+  - [MS3](ms3_s1)
+  - [MS4](ms4_s1)
 ---
 
 - [Sidebar](_sidebar)
