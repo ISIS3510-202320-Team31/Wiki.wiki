@@ -21,7 +21,7 @@
 * [Tony Santiago Montes Buitrago - Problem 1](MS2_3_Tony)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_3_Daniel)
 * [Cristian Armando Sanchez Ocampo - Problem 2](MS2_3_Cristian)
-* [Luccas Rojas Becerra - Problem 2](MS2_3_Luccas)
+* [Luccas Rojas Becerra - Problem 2](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/Ed_7a4ZJycxEsOrh_5XNMYsBZVp7bqt2xKCnk1OWz9is6Q?e=ElYu3S)
 * [Laura Vanessa Martinez Prieto - Problem 3](MS2_3_Vanessa)
 * [Nicolas Enrique Rueda Rincón - Problem 4](MS2_3_Nicolas)
 
