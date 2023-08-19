@@ -12,7 +12,8 @@ Explain data handling and the format; if necessary, participants can sign it.
 **Understanding details about the interviewee's experience in finding university-related information (Problem 1):**
 
 - Did you find it challenging to locate specific information when you first entered the university?
-  - Aims to understand the experience of finding information on a specific topic when just starting university.
+ 
+> Aims to understand the experience of finding information on a specific topic when just starting university.
 
 - What channels or methods come to mind when thinking about how to search for information on the following topics?
   - Library (how to use online resources)
@@ -26,7 +27,8 @@ Explain data handling and the format; if necessary, participants can sign it.
   - Trash bins (or the gym)
   - University initiatives
   - University events
-  - Aims to discover known channels or means for information search.
+ 
+> Aims to discover known channels or means for information search.
 
 **Understanding interviewee's opinions and experiences regarding university events and initiatives (Problem 2):**
 
