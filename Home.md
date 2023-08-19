@@ -10,6 +10,11 @@
 * Cristian Armando Sanchez Ocampo
 * Laura Vanessa Martinez Prieto
 
+### Problems
+
+* Problem 1:
+* Problem 2:
+
 ---
 
 ### **Table of content**
