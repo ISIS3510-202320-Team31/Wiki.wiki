@@ -21,31 +21,20 @@ Questions
 
 # Questions
 
-## Understanding details about the interviewee's experience in finding university-related information (Problem 1):
+## Understanding details about the interviewee's experience in finding university-related information (Problem 4):
 
-- Did you find it challenging to locate specific information when you first entered the university?
+- Did you have any problems with finding restaurants at the university?
  
-> Aims to understand the experience of finding information on a specific topic when just starting university.
+> Aims to understand if the student had problems finding restaurants or places to have lunch. In the interview it wasnt a major problem so I keep asking more problems the student has.
 
-- What channels or methods come to mind when thinking about how to search for information on the following topics?
-  - Library (how to use online resources)
-  - Bookeau (how to reserve spaces and what spaces can be reserved)
-  - Exchanges
-  - Course programs or themes
-  - Program, faculty-related information
-  - Academic options, double programs
-  - Campus-related information
-  - University services
-  - Trash bins (or the gym)
-  - University initiatives
-  - University events
+- Did you had problems enrolling in the university courses?
+> Aims to find out if the student had problems enrolling subjects throughout the carrer. The student said that it has problems in Banner registering a subject, and with the occupation of the classes.
 
-Entrevista: Estudiante de 21 años, cursando noveno semestre de Arquitectura en la Universidad de los Andes.
+- Did you had any problems due to the overcrowding of first semester students?
+ 
+> Aims to understand the point of view of the student. She had said previusly that there were a lots of problems with the classes, like other carrers using the classroms that are asigned for Architecture students, and the other classes that are teaching in their classrooms.
 
-Link al audio (27 minutos): [Entrevista Completa](https://uniandes-my.sharepoint.com/:f:/r/personal/ne_rueda_uniandes_edu_co/Documents/Moviles%20MS2?csf=1&web=1&e=UP9F5s)
+- Did you find it challenging to find open classes or time limited classes in the university ?
+ 
+> Aims to find if the stund has any problems finding open classes or the ones that are weekly published by Decanatura using the institucional email.
 
-Link al resumen del audio (5 minutos): [Resumen de la entrevista](https://uniandes-my.sharepoint.com/:f:/r/personal/ne_rueda_uniandes_edu_co/Documents/Moviles%20MS2?csf=1&web=1&e=UP9F5s)
-
------------------------------------------------------------------------------------------------------
-
-Proposito de la entrevista: Encontrar problemas que tiene la estudiante a lo largo de la carrera. Se le pregunta si ha tenido dificultad a la hora de almorzar, a la hora de inscribir tareas, con los cupos de los salones, con los espacios del campus, con las actividades de decanatura y con las clases abiertas.
