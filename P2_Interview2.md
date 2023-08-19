@@ -1,6 +1,9 @@
 # Uniandes Groups Interview
 
-Mobile Interview (Uniandes Groups)
+[Link to Uniandes Groups Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/Ed_7a4ZJycxEsOrh_5XNMYsBZVp7bqt2xKCnk1OWz9is6Q?e=ElYu3S)
+
+## Mobile Interview Questions(Uniandes Groups)
+
 1. Introduce myself and then explain to the person what the interview I'm about to conduct is about. Mention that it's for mobile devices, with the purpose of identifying issues that could be addressed in the course, etc.
 Purpose: Provide the person with information about us to establish trust. Additionally, explain the purpose of the interview.
 
@@ -32,4 +35,4 @@ Purpose: This question aims to determine if the interviewee has experienced a si
 9. (If the interviewee believes forming university groups is a problem) Based on your answers, it seems that forming groups is generally a problem that affects your university life in some way. How would you like this problem to be solved? How do you think this problem could be addressed overall?
 Purpose: This question taps into the interviewee's creativity to suggest possible aspects a viable solution should have. The answers will help refine or complement the proposed solution ideas.
 
-[Uniandes Groups Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/Ed_7a4ZJycxEsOrh_5XNMYsBZVp7bqt2xKCnk1OWz9is6Q?e=ElYu3S)
+## What, How, Why Method
