@@ -27,8 +27,8 @@ Questions
  
 > Aims to understand if the student had problems finding restaurants or places to have lunch. In the interview it wasnt a major problem so I keep asking more problems the student has.
 
-- Did you had problems enrolling in the university courses?
-> Aims to find out if the student had problems enrolling subjects throughout the carrer. The student said that it has problems in Banner registering a subject, and with the occupation of the classes.
+- Did you had problems registering in the university courses?
+> Aims to find out if the student had problems registering subjects throughout the carrer. The student said that it has problems in Banner registering a subject, and with the occupation of the classes.
 
 - Did you had any problems due to the overcrowding of first semester students?
  
