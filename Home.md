@@ -3,7 +3,7 @@
 ### Team Flutter
 * Luccas Rojas Becerra
 * Nicolas 
-* Tony
+* Tony Montes
 
 ### Team Kotlin
 * Daniel Esteban Aguilera Figueroa
