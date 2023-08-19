@@ -35,10 +35,4 @@ Purpose: This question aims to determine if the interviewee has experienced a si
 9. (If the interviewee believes forming university groups is a problem) Based on your answers, it seems that forming groups is generally a problem that affects your university life in some way. How would you like this problem to be solved? How do you think this problem could be addressed overall?
 Purpose: This question taps into the interviewee's creativity to suggest possible aspects a viable solution should have. The answers will help refine or complement the proposed solution ideas.
 
-## Insights What, How, Why Method
-### First insight
-#### What
-The interviewee says groups are a very important part of university, mostly because she studies in a career that needs a lot of groups for her protects in university.
-#### How
-#### Why
 
