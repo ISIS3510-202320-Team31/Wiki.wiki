@@ -1,6 +1,8 @@
-# Uniandes Financial Organization 
+# Uniandes Groups Interview
 
-Mobile Interview (Uniandes Financial Organization)
+[Link to Uniandes Financial Organization Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EdwwcH05qrlFi6VXVnovWoABT0GT0ZqsC8nC6o-VAI6ESg?e=A5GcJP)
+
+## Mobile Interview (Uniandes Financial Organization)
 
 **Introduction and Consent:**
 The purpose of the interview is established, and the consent of the interviewee is requested. This is crucial to ensure that the student's participation is voluntary and that they are informed about the purpose of the interview, ensuring the ethics of the research.
@@ -24,6 +26,3 @@ Interviewer: What is your opinion on the importance of addressing this issue in 
 Interviewer: Have you ever felt the need to seek help or personalized guidance to improve your financial management? How do you typically approach this challenge?
 
 Interviewer: Thank you.
-
-
-[Uniandes Financial Organization Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EdwwcH05qrlFi6VXVnovWoABT0GT0ZqsC8nC6o-VAI6ESg?e=A5GcJP )
