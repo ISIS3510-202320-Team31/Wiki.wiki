@@ -12,7 +12,7 @@
 * [Tony Santiago Montes Buitrago - Problem 1](P1_Interview1)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](P1_Interview2)
 * [Cristian Armando Sanchez Ocampo - Problem 2](P2_Interview1)
-* [Luccas Rojas Barrera - Problem 2](P2_Interview2)
+* [Luccas Rojas Becerra - Problem 2](P2_Interview2)
 * [Laura Vanessa Martinez Prieto - Problem 3](P3_Interview1)
 * [Nicolas Enrique Rueda Rincón - Problem 4](P4_Interview1)
 
@@ -21,7 +21,7 @@
 * [Tony Santiago Montes Buitrago - Problem 1](MS2_3_Tony)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_3_Daniel)
 * [Cristian Armando Sanchez Ocampo - Problem 2](MS2_3_Cristian)
-* [Luccas Rojas Barrera - Problem 2](MS2_3_Luccas)
+* [Luccas Rojas Becerra - Problem 2](MS2_3_Luccas)
 * [Laura Vanessa Martinez Prieto - Problem 3](MS2_3_Vanessa)
 * [Nicolas Enrique Rueda Rincón - Problem 4](MS2_3_Nicolas)
 
@@ -30,7 +30,7 @@
 * [Tony Santiago Montes Buitrago - Problem 1](MS2_4_Tony)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_4_Daniel)
 * [Cristian Armando Sanchez Ocampo - Problem 2](MS2_4_Cristian)
-* [Luccas Rojas Barrera - Problem 2](MS2_4_Luccas)
+* [Luccas Rojas Becerra - Problem 2](MS2_4_Luccas)
 * [Laura Vanessa Martinez Prieto - Problem 3](MS2_4_Vanessa)
 * [Nicolas Enrique Rueda Rincón - Problem 4](MS2_4_Nicolas)
 
