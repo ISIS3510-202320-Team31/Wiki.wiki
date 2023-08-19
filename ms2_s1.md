@@ -30,7 +30,7 @@
 * [Tony Santiago Montes Buitrago - Problem 1](MS2_4_Tony)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_4_Daniel)
 * [Cristian Armando Sanchez Ocampo - Problem 2](MS2_4_Cristian)
-* [Luccas Rojas Becerra - Problem 2](MS2_4_Luccas)
+* [Luccas Rojas Becerra - Problem 2](Luccas_Interview_Uniandes_Groups_Insights)
 * [Laura Vanessa Martinez Prieto - Problem 3](MS2_4_Vanessa)
 * [Nicolas Enrique Rueda Rincón - Problem 4](MS2_4_Nicolas)
 
