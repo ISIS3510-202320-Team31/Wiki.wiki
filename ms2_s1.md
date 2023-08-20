@@ -27,7 +27,7 @@
 
 ## 3.2. Interview Summary
 
-* [Interview Summary](https://uniandes-my.sharepoint.com/:u:/r/personal/t_montes_uniandes_edu_co/Documents/M%C3%B3viles/Entrevistas/Interview%20Summary.mp3?csf=1&web=1&e=6y00ga)
+* [Interview Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EeafHymBF1ZKg7Jqcq9pYgkBOwonN0n6xV57GRjmEFioSw?e=XVRYfV)
 
 ## 4. Complete situations of each interview
 
