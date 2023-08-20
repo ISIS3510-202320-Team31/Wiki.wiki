@@ -1,3 +1,5 @@
+## Insights What, How, Why Method
+
 | Situation | What?                                                      | How?                                                      | Why?                                                      | Who?                                                     |
 |-----------|------------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|----------------------------------------------------------|
 | Insight 1: Group Impact | University groups provide a space for integration and student engagement. | Students are drawn to the diverse range of available group options and their potential for connecting with like-minded individuals. | These groups serve as platforms that allow students to socialize, share experiences, and collaborate in areas of interest. | Student of Industrial and Systems Engineering, in seventh and fourth semesters respectively. Interested in university groups. |
