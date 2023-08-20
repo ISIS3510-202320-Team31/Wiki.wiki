@@ -1,4 +1,4 @@
-# Mobile Interview Questions (Tesis & Conflicts)
+# Mobile Interview Questions (Thesis & Conflicts)
 
 Purpose of the interview: Find problems that the student has throughout the career. The student was asked if she has had any difficulties at lunchtime, when registering assignments, with the quotas in the classrooms, with the campus spaces, with the dean's activities and with the open classes.
 
