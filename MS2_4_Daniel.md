@@ -10,7 +10,7 @@ WHY: The university utilizes effective information management to ensure students
 
 ### Insight 2: Need of a Centralized Place for Information
 
-WHAT: There is a recognized need for a centralized platform or system to consolidate and disseminate information.
+WHAT: The interviewee has a recognized need for a centralized platform or system to consolidate and disseminate information.
 
 HOW: Currently, information seems to be scattered across various channels and platforms, making it challenging for students to access important information efficiently.
 
@@ -18,7 +18,7 @@ WHY: A centralized information hub would streamline access to critical informati
 
 ### Insight 3: Some Relevant Information is Conveyed by Word of Mouth
 
-WHAT: Certain relevant information is transmitted through informal channels such as word of mouth among students.
+WHAT: The interviewee says that certain relevant information is transmitted through informal channels such as word of mouth among students.
 
 HOW: Students often rely on peer communication and social networks to acquire specific information not readily available through official university channels.
 
@@ -26,7 +26,7 @@ WHY: This reliance on word of mouth could be due to gaps in the university's off
 
 ### Insight 4: Need for Social Interaction and Event Sharing
 
-WHAT: There is a perceived need for improved social interaction and event sharing among students.
+WHAT: The interviewee says there is a perceived need for improved social interaction and event sharing among students.
 
 HOW: Social events and important gatherings are currently communicated through various channels, including posters, social media, and student organizations.
 
