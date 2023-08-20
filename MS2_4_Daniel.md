@@ -6,7 +6,7 @@ WHAT: The interviewee says that the information management used by the universit
 
 HOW: The interviewee had the first hand experience as a student of the university. They got the information through the University mail services provided. 
 
-WHY: 
+WHY: The university utilizes effective information management to ensure students receive pertinent information to support their academic journey and campus life. This is essential to keep students informed and engaged.
 
 ### Insight 2: Need of a Centralized Place for Information
 
