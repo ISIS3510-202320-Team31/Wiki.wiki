@@ -20,7 +20,7 @@
 
 * [Tony Santiago Montes Buitrago - Problem 1](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EXusGljHvwxFqCpyH-7jrcsB0ZHtP8Dttutz6i_m-V9uYw?e=a06Mml)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](MS2_3_Daniel)
-* [Cristian Armando Sanchez Ocampo - Problem 2](MS2_3_Cristian)
+* [Cristian Armando Sanchez Ocampo - Problem 2](https://uniandes-my.sharepoint.com/:u:/r/personal/t_montes_uniandes_edu_co/Documents/M%C3%B3viles/Entrevistas/entrevista%20-%20problema%20grupos.m4a?csf=1&web=1&e=RoluRs)
 * [Luccas Rojas Becerra - Problem 2](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/Ed_7a4ZJycxEsOrh_5XNMYsBZVp7bqt2xKCnk1OWz9is6Q?e=ElYu3S)
 * [Laura Vanessa Martinez Prieto - Problem 3](https://uniandes-my.sharepoint.com/:u:/g/personal/t_montes_uniandes_edu_co/EdwwcH05qrlFi6VXVnovWoABT0GT0ZqsC8nC6o-VAI6ESg?e=A5GcJP)
 * [Nicolas Enrique Rueda Rincón - Problem 4](https://uniandes-my.sharepoint.com/:f:/r/personal/ne_rueda_uniandes_edu_co/Documents/Moviles%20MS2?csf=1&web=1&e=UP9F5s)
