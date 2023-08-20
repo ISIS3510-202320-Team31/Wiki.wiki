@@ -48,4 +48,4 @@
 
 ## 7. Prototype Video
 
-* [Video](https://youtu.be/TBleyuUMgJ4)
+* [Video](https://youtu.be/CDaOs8nh-ac)
