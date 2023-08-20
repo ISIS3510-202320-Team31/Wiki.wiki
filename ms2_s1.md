@@ -48,4 +48,4 @@
 
 ## 7. Prototype Video
 
-* [Video](MS2_7)
+* [Video](https://www.youtube.com/watch?v=L6bq5HtC96w)
