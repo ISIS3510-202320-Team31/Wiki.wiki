@@ -1,20 +1,23 @@
 ## MS3
 
-## 1. Explanation and evidence of brainstorming process.
+## 1. Explanation and evidence of brainstorming process
 
-* Problem 1: ertert
 
-## 2. The decision process.
 
-* [Tony Santiago Montes Buitrago - Problem 1](P1_Interview1)
-* [Daniel Esteban Aguilera Figueroa - Problem 1](P1_Interview2)
-* [Cristian Armando Sanchez Ocampo - Problem 2](P2_Interview1)
-* [Luccas Rojas Becerra - Problem 2](P2_Interview2)
-* [Laura Vanessa Martinez Prieto - Problem 3](P3_Interview1)
-* [Nicolas Enrique Rueda Rincón - Problem 4](P4_Interview1)
+## 2. The decision process
 
-## 3. Empathy maps.
 
-## 4. Personas.
 
-## 5. Solution description.
+## 3. Empathy maps
+
+* [Tony Santiago Montes Buitrago](MS3_3_Tony)
+* [Daniel Esteban Aguilera Figueroa](MS3_3_Daniel)
+* [Cristian Armando Sanchez Ocampo](MS3_3_Cristian)
+* [Luccas Rojas Becerra](MS3_3_Luccas)
+* [Laura Vanessa Martinez Prieto](MS3_3_Vanessa)
+* [Nicolas Enrique Rueda Rincón](MS3_3_Nicolas)
+
+## 4. [Personas](MS3_Personas)
+
+## 5. [Solution description](MS3_Solution)
+
