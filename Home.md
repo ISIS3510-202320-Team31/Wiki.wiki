@@ -1,4 +1,4 @@
-## Team 31
+# Team 31
 
 ### Team Flutter
 * Luccas Rojas Becerra
@@ -16,6 +16,16 @@
 * Problem 2: The issue we aimed to tackle pertains to the establishment of university-based groups. These groups hold significant value for activities such as studying, recreational pursuits, dance, and sports practice. However, the process of forming these groups within the university context often proves to be challenging, yet it has the potential to be more streamlined. Facilitating the creation of such groups would offer individuals with akin interests the opportunity to interact, fostering social connections and enabling them to forge relationships with those who share their hobbies.
 
 ---
+
+# Sprint 1
+
+## [Micro Sprint 1](ms1_s1)
+
+## [Micro Sprint 2](ms2_s1)
+
+## [Micro Sprint 3](ms3_s1)
+
+## [Micro Sprint 4](ms4_s1)
 
 ### **Table of content**
 
