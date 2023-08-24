@@ -1,10 +1,10 @@
 ## MS3
 
-## 1. Selected problems from the O1 (padlet) activity
+## 1. Explanation and evidence of brainstorming process.
 
-* Problem 1: The problem is that students, especially newcomers, often face difficulties when trying to access specific information within the university environment. Vital details such as course extensions, faculty particulars, support service contacts, building directions, and other pertinent resources can be challenging to locate. This lack of
+* Problem 1: ertert
 
-## 2. Interview structure of every member and selected problem
+## 2. The decision process.
 
 * [Tony Santiago Montes Buitrago - Problem 1](P1_Interview1)
 * [Daniel Esteban Aguilera Figueroa - Problem 1](P1_Interview2)
@@ -13,4 +13,8 @@
 * [Laura Vanessa Martinez Prieto - Problem 3](P3_Interview1)
 * [Nicolas Enrique Rueda Rincón - Problem 4](P4_Interview1)
 
-## 3.1. Interviews
+## 3. Empathy maps.
+
+## 4. Personas.
+
+## 5. Solution description.
