@@ -19,5 +19,5 @@
 
 ## 4. [Personas](MS3_Personas)
 
-## 5. [Solution description](MS3_Solution)
+## 5. Solution description
 
