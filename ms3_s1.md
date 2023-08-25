@@ -22,7 +22,6 @@
 * [Persona 1](MS3_Persona_1)
 * [Persona 2](MS3_Persona_2)
 * [Persona 3](MS3_Persona_3)
-* [Persona 4](MS3_Persona_4)
 
 ## 5. Solution description
 
