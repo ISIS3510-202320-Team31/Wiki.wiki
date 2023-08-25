@@ -4,9 +4,6 @@
 # Event Organizer
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/66e26816-b269-4ba9-b4fd-cc0978445c5c)
 
-# Event Organizer
-![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/ee2f07de-ab47-413d-b3d0-334bb47cabaf)
-
 # Universidad de los Andes professor
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69610928/fa003ab6-b9da-4c22-83ef-99daa77082c1)
 
