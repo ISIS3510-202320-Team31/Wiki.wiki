@@ -28,6 +28,12 @@ so assistant be aware of the events. Finally, we are also aiming to promote spor
 * [Persona 2](MS3_Persona_2)
 * [Persona 3](MS3_Persona_3)
 
+For the exercise purpose, we are using the following names for our personas so that it is easier to organize and show the diagrams and information. They will be used in the SOLUTION DESCRIPTION and the BRAINSTORMING PROCESS
+
+Persona 1: Persona interested in groups and events
+Persona 2: Persona seeking to create groups and events
+Persona 3: University Event Organizer
+
 ## 5. Solution description
 The solution that we propose is an app that simplifies the process in which students and teachers organize and join events in the university. We identified that people often suffer from finding information about events and groups. Additionally, many other students struggle findings nice events that fit their preferences and have issues when building their own groups. In fact, these students are very interested on many topics and will love to belong to this groups. We seek to diminish the gap between these two users by creating and app that will allow the community to publish, discover and join events of many different topics.
 
