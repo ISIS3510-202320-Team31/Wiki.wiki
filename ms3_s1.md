@@ -10,10 +10,10 @@ For the exercise purpose, we are using the following names for our personas so t
 ### Table of content
 
 * [1. Decision of problem](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
-* [2. Brainstorming the solution](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
-* [3. Empathy Maps](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
-* [4. Personas](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
-* [5. Solution Description](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+* [2. Brainstorming the solution](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#2-brainstorming-the-solution-ideate)
+* [3. Empathy Maps](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#3-empathy-maps)
+* [4. Personas](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#4-personas)
+* [5. Solution Description](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#5-solution-description)
 
 ## 1. Decision of problem
 
