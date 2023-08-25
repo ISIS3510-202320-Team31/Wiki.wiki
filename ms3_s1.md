@@ -7,6 +7,14 @@ For the exercise purpose, we are using the following names for our personas so t
 * Persona 2: Persona seeking to create groups and events
 * Persona 3: University Event Organizer
 
+### Table of content
+
+* [1. Decision of problem](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+* [2. Brainstorming the solution](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+* [3. Empathy Maps](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+* [4. Personas](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+* [5. Solution Description](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms3_s1#1-decision-of-problem)
+
 ## 1. Decision of problem
 
 As an outcome of the MS2 deliverable, our investigation yielded four problem statements within the domain of university contexts involving university students. These problem statements were extracted from the interviews conducted by each member of the team. Detailed descriptions of the four proposed problems can be accessed here ([MS2](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms2_s1)).
