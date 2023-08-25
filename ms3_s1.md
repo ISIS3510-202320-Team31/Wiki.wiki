@@ -12,11 +12,12 @@ A noteworthy synthesis of the aforementioned problems led to the following compo
 
 ## 2. Brainstorming the solution (Ideate)
 
-To build up the solution to the problem we used a divergence convergence strategy. In this manner, we collected ideas from every person in the group to solve the problem. We accepted all kinds of ideas, we did a process of "yes and" to complement the ideas of others and build up the essentials of the solution. When everyone was out of more ideas for solving the problems we decided to do a convergence strategy, in this manner we labeled each idea into one of three categories: "Must do"(green), "May do"(yellow), and "Not worth it"(red). The ideas that were categorized as "Must do" are the ones that should be implemented in the MVP, the ones that were categorized as "May do" were ideas that could add some value to the final product, but are not essential for an MVP. Finally, the ideas categorized as "Not worth it" are ideas that don't necessarily help solve the problem and add no value to our solution.
+To build up the solution to the problem we used a divergence convergence strategy. In this manner, we collected ideas from every person in the group to solve the problem. We accepted all kinds of ideas, we did a process of "yes and" to complement the ideas of others and build up the essentials of the solution. When everyone was out of more ideas for solving the problems we decided to do a convergence strategy, in this manner we labeled each idea into one of three categories: "Must do"(green), "May do"(yellow), and "Not worth it"(red). The ideas that were categorized as "Must do" are the ones that should be implemented in the MVP, the ones that were categorized as "May do" were ideas that could add some value to the final product, but are not essential for an MVP. Finally, the ideas categorized as "Not worth it" are ideas that don't necessarily help solve the problem and add no value to our solución. In the next image the brainstorming process is show clearly. 
 
 ![Brainstorming process](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/b4f60e14-5aa4-4bb4-bcc4-4d3b25fb1dcc)
 
-
+The main points we decided that are relevant aim the facility for people to join and create groups. To address this, we are going to create QRs to join events, we also want people to create events and groups so other students can join. Additionally, we believe that a schedule for knowing when are the incomming events 
+so assistant be aware of the events. Finally, we are also aiming to promote sports events, allowing the creation of tournaments and a variety of activities. 
 ## 3. Empathy maps
 
 * [Empathy Maps](MS3_EM)
