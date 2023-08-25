@@ -3,9 +3,9 @@
 ### Clarifications
 For the exercise purpose, we are using the following names for our personas so that it is easier to organize and show the diagrams and information. They will be used in the SOLUTION DESCRIPTION and the BRAINSTORMING PROCESS
 
-Persona 1: Persona interested in groups and events
-Persona 2: Persona seeking to create groups and events
-Persona 3: University Event Organizer
+* Persona 1: Persona interested in groups and events
+* Persona 2: Persona seeking to create groups and events
+* Persona 3: University Event Organizer
 
 ## 1. Decision of problem
 
