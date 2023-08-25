@@ -2,14 +2,6 @@
 
 ## 1. Decision of problem
 
-As a result of the MS2 deliverable, we had four interesting problems related to university-like contexts that involve university students, all investigated in the interviews released by each member of the team, you can check the 4 proposed problems here ([MS2](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms2_s1)).
-
-After doing a process of *Lateral Thinking* in multiple team meetings, we found that many of the interviewees mentioned the lack of a centered channel for communicating students to create groups for multiple things such as sports (a casual volleyball game), gym, study, etc, or even for initiatives calls: automate group creating for the students who applied. Also, we found that even when we thought that problem #1 was the most important, the interviewees mentioned that the most important part of the problem was unifying university events in one place, showing information about them like "Name", "Organizer", "Date", "Time", "Place", "Description", etc.
-
-We found an interesting *Problem Combination* between these problems, mixing them into this problem:
-
-> 
-
 As an outcome of the MS2 deliverable, our investigation yielded four problem statements within the domain of university contexts involving university students. These problem statements were extracted from the interviews conducted by each member of the team. Detailed descriptions of the four proposed problems can be accessed here ([MS2](https://github.com/ISIS3510-202320-Team31/Wiki/wiki/ms2_s1)).
 
 Subsequent to engaging in a process characterized by *Lateral Thinking* during various team meetings, we discerned a recurring theme. A considerable number of interviewees highlighted the absence of a centralized platform for facilitating student interactions and group formation across diverse activities such as informal sports events (e.g., casual volleyball games), gym sessions, study sessions, and even for issuing calls for various initiatives. Concurrently, we noted a significant revelation—despite our initial assumption that problem #1 held paramount importance—interviewees consistently emphasized the significance of aggregating university-related events within a singular platform. This platform would showcase comprehensive event information including attributes such as "Name," "Organizer," "Date," "Time," "Location," and "Description."
