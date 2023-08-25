@@ -29,3 +29,7 @@ To build up the solution to the problem we used a divergence convergence strateg
 
 ## 5. Solution description
 The solution that we propose is an app that simplifies the process in which students and teachers organize and join events in the university. We identified that people often suffer from finding information about events and groups. Additionally, many other students struggle findings nice events that fit their preferences and have issues when building their own groups. In fact, these students are very interested on many topics and will love to belong to this groups. We seek to diminish the gap between these two users by creating and app that will allow the community to publish, discover and join events of many different topics.
+
+![prototype](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/6e92f06f-f617-47d9-96e1-ca4d2c5d2dc7)
+
+
