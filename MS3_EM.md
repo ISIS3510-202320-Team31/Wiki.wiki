@@ -2,7 +2,7 @@
 ![Empathy Map Gym_2023-08-25_17-07-57](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8dc51fcd-a9d4-48be-8284-4614b40c956f)
 
 # Event Organizer
-![MS3_Empathy_Nicolas](https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/54c07d2c-be8c-430b-bfbc-84fca6b347a2)
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/66e26816-b269-4ba9-b4fd-cc0978445c5c)
 
 # Event Organizer
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/ee2f07de-ab47-413d-b3d0-334bb47cabaf)
