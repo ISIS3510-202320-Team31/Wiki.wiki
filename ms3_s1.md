@@ -13,6 +13,7 @@ To build up the solution to the problem we used a divergence convergence strateg
 
 ## 3. Empathy maps
 
+* [Empathy Maps](MS3_EM)
 
 ## 4. Personas
 
