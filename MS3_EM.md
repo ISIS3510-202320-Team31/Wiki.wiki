@@ -13,6 +13,7 @@
 # University student
 ![empathy_map_2](https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/6e830a8b-a4bf-4892-a137-3b942856c1c6)
 
-| Daniel Aguilera |        |
+### Daniel Aguilera
+| University Student | Group Seeker |
 | --------------- | ------ |
 | ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/d735d611-c39e-4fa9-af75-0dcab97c6116) | ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/60b7d261-aa52-482f-9a4e-9300bacb0768) |
