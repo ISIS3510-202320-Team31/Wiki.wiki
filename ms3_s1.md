@@ -33,6 +33,11 @@ To build up the solution to the problem we used a divergence convergence strateg
 
 The main points we decided that are relevant aim the facility for people to join and create groups. To address this, we are going to create QRs to join events, we also want people to create events and groups so other students can join. Additionally, we believe that a schedule for knowing when are the incomming events 
 so assistant be aware of the events. Finally, we are also aiming to promote sports events, allowing the creation of tournaments and a variety of activities. 
+
+The next image shows how the brainstorm fits the profile from the personas. The arrows indicate which requirement helps to solve each personas problems and reduce their pain points.
+
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/0377efca-70a9-45bd-b40f-1ff8a2881c47)
+
 ## 3. Empathy maps
 
 * [Empathy Maps](MS3_EM)
