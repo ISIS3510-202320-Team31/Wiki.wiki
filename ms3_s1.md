@@ -53,6 +53,8 @@ The solution that we propose is an app that simplifies the process in which stud
 
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/9ab5ffe1-cbfc-4e85-a487-88b00802edbe)
 
+We have divided our solution in four "screens", the ones shown above. Each one of them is thought as a way to tackle all our personas problem and complement our work and brainstorming made last week. The following diagram explains their relation with the stated problem and how they help to deal with it.
+
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/4d1772c8-df20-4667-955b-992126a5c326)
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/c03a01f8-f2bf-45b3-acc9-50d78620cf47)
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/858f3c78-b440-4206-a607-5ab079dda318)
