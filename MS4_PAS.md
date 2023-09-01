@@ -13,33 +13,3 @@
 |11|University event organizers want to study the profile of the students who assisted a specific event|Create an assistance form to ask students who assisted, about the desired information||
 |12|Emilia wants to know about the available university events on the university in this month, also she wants to know the date, place, and type of events|Look for each event one by one collect the information, and place it on her Google Calendar||
 
-- Compartir rápidamente una invitación a un grupo
-- Crear torneos, no tener contra quién jugar
-- Iniciativa -> convocatorias
-
-<table>
-    <thead>
-        <tr>
-            <th>#</th>
-            <th>Problem</th>
-            <th>Alternative</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan=4>L1 Name</td>
-            <td rowspan=2>L2 Name A</td>
-            <td>L3 Name A</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table>
