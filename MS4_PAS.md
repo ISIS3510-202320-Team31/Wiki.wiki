@@ -2,7 +2,7 @@
 |#|Problem|Alternative|Solution|
 |--|--|--|--|
 |1|Uniandes wants to promote academic events and not many students are receiving this information|Uniandes sends e-mails and uploads event information on social media like Instagram and Tiktok|A centralized platform designed for promoting and categorizing events, aiming to simplify the process of discovering interesting event details for students.|
-|3|A student wants to play volleyball with other people and enjoy a nice match, but he does not have enough available friends|Ask on Facebook and WhatsApp groups to play volleyball||
+|3|A student wants to play volleyball with other people and enjoy a nice match, but he does not have enough available friends|Ask on Facebook and WhatsApp groups to play volleyball|An app that allows the student to search for groups and complete the amount of people he needs to develop this activity|
 |4|A student would like just to get to know about university events of his interest|Get to know all the available university events (massive information) so he may skip relevant events for him||
 |5|Someone wants to create an event for showing and sharing his project|He uses social media like "Confesiones Uniandes" to extend his invitation to more people||
 |6|Many students want to raffle or sell tickets or objects they don't use anymore (like calculators)|They can write on WhatsApp massive groups for interested people to buy tickets for the raffles or the selling objects||
