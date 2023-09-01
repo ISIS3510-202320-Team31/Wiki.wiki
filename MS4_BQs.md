@@ -1,5 +1,5 @@
 ### Type 1
-1. How frequently do users encounter crashes or technical glitches while using the application?
+1. How frequently do users encounter crashes or technical glitches while using the application monthly?
 
 ### Type 2
 2. Which were my most popular events, and how much assistance did they have?
