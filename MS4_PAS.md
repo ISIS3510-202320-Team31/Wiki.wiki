@@ -10,8 +10,8 @@
 |8|Pepe wants to organize a soccer tournament to practice his skills with his team, but he doesn't know enough people who play soccer to organize the whole tournament|Play half and half within the same team (not enough people, not a good practice)||
 |9|SinfonIA wants to include new students in the initiative, but many people skip the announcement e-mail which is sent only once in the semester|Go to the 5th floor in the ML building, to announce the call of new people||
 |10|A wine-tasting event organizer wants to share the invitation for people to assist with his event, but he has to make sure that all the assistants have more than 18 years of |Create a registration form to check whether an assistant has ID or not|Closed groups|
-|11|University event organizers want to study the profile of the students that assisted a specific event|||
-|12||||
+|11|University event organizers want to study the profile of the students who assisted a specific event|Create an assistance form to ask students who assisted, about the desired information||
+|12|Emilia wants to know about the available university events on the university in this month, also she wants to know the date, place, and type of events|Look for each event one by one collect the information, and place it on her Google Calendar||
 
 - Compartir rápidamente una invitación a un grupo
 - Crear torneos, no tener contra quién jugar
@@ -23,7 +23,6 @@
             <th>#</th>
             <th>Problem</th>
             <th>Alternative</th>
-            <th>Solution</th>
         </tr>
     </thead>
     <tbody>
