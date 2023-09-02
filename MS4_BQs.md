@@ -8,7 +8,7 @@
 5. What are the events I would like on this app based on my last week interactions?
 
 ### Type 3
-6. What is the most consistently used feature on the app?
+6. What is the most consistently used feature on the app weekly?
 7. What are the least engaged features that users interact with, on average, fewer than 5 times a week?
 8. Do usually people like app event recommendations, based on their interests and previous events?
 
