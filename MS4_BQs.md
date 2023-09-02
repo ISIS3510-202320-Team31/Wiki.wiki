@@ -14,7 +14,7 @@
 
 ### Type 4
 
-9. What type of events have the highest assistance rate monthly?
+9. What type of events have the highest attendance rate monthly?
 
 ### Type 5
 
