@@ -5,7 +5,7 @@
 2. Which were my most popular events in the last month, and how much attendance did they have?
 3. What are the last events I attended in the last month?
 4. Which are the topics that I was interested the most in the last month?
-5. Is there any event I would like on this week?
+5. What are the events I would like on this app based on my last month interactions?
 
 ### Type 3
 6. What is the most consistently used feature on the app?
