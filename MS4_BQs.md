@@ -2,8 +2,8 @@
 1. How frequently do users encounter crashes or technical glitches while using the application monthly?
 
 ### Type 2
-2. Which were my most popular events, and how much attendance did they have?
-3. What are the last events I attended?
+2. Which were my most popular events in the last month, and how much attendance did they have?
+3. What are the last events I attended in the last month?
 4. Which are the topics that I was interested the most in the last month?
 5. Is there any event I would like on this week?
 
