@@ -8,4 +8,6 @@ The main problem is how universities and college students make clubs and events.
 ### 1.2 Proposed solution
 We present an innovative application that consolidates the process of organizing events and facilitates the creation and management of interest-based groups. This approach aims to simplify the experience for both students and the university, making event creation and group formation more accessible. Our goal is to engage a wider range of students, including those who typically don't attend events, by uniting them through shared interests and encouraging greater participation.
 
-## PAS
+## 2. PAS
+
+- [PAS](MS4_PAS)
