@@ -30,7 +30,7 @@
 
 12. What type of events have the highest attendance rate monthly? 
 >This question is a type 4 due to the fact that it seeks to gather information related to the most attended events monthly. Based on this, many event organizers can organize their activities.
-13.Which users are the most influential? (Their events have the highest participation monthly)
+13. Which users are the most influential? (Their events have the highest participation monthly)
 >This is a good type 4 question because this data can help the business to contact these users and find the strategies they use for promoting their events.
 
 ### Type 5
