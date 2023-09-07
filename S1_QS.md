@@ -26,3 +26,17 @@
 |App status and context|The application is actively running and a user is logged in|
 |Changes in the context|The user wants to create a new event or group|
 |System reaction|The app should create the event and make it public in less than 1 second|
+
+|Scenario name|5. Rapid User Growth |
+|--|--|
+|Quality attributes| Scalability |
+|App status and context| The app is experiencing a surge in new users and event creation. |
+|Changes in the context| User registration and event creation activity increase significantly. |
+|System reaction| The system should automatically scale its resources to handle increased user load, ensuring that event creation remains responsive and data integrity is maintained. |
+
+|Scenario name|6. Limited Memory |
+|--|--|
+|Quality attributes| Performance |
+|App status and context| The user's device is running multiple memory-intensive apps concurrently. |
+|Changes in the context| The user starts the event creation process. |
+|System reaction| The app should monitor memory usage and prioritize memory-efficient operations, preventing crashes or slowdowns. It should provide feedback if the device's memory is insufficient. |
