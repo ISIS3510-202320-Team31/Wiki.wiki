@@ -40,3 +40,17 @@
 |App status and context| The user's device is running multiple memory-intensive apps concurrently. |
 |Changes in the context| The user starts the event creation process. |
 |System reaction| The app should monitor memory usage and prioritize memory-efficient operations, preventing crashes or slowdowns. It should provide feedback if the device's memory is insufficient. |
+
+|Scenario name|7. Feature states |
+|--|--|
+|Quality attributes| Scalability |
+|App status and context| Many users are trying to sign up for a very popular event at the same time. The mobile application is sending requests to the server to change the status of event registrants. |
+|Changes in the context| Users must be put in a queue to know which ones can register and which ones cannot. |
+|System reaction| The application must oversee responding to the number of requests and inform the user of the status of his registration to the event/group in a period of less than 5 seconds. |
+
+|Scenario name|8. Features usability |
+|--|--|
+|Quality attributes| Usability |
+|App status and context| A university professor wants to create an event to give a talk. The main page of the extension shows the most popular events. |
+|Changes in the context| The user cannot identify the functionality of creating an event since he is not very tech savvy. |
+|System reaction| The application should be intuitive and easy to navigate for different levels of experience with technologies. Allowing to find any important functionality in less than 2 clicks. |
