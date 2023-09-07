@@ -31,3 +31,7 @@ We present an innovative application that consolidates the process of organizing
 ## 5. Empathy maps
 
 * [Empathy Maps](MS3_EM)
+
+## 6. Business Questions
+
+- [Business Questions](MS4_BQs)
