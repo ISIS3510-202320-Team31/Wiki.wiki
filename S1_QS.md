@@ -1,4 +1,7 @@
 ## Quality Scenarios
-
-|Alternative|Solution|
-|Uniandes wants to promote academic events and not many students are receiving this information|Uniandes sends e-mails and uploads event information on social media like Instagram and Tiktok|
+1.
+|Scenario name: |xxx|
+|Quality attributes|xxx|
+|App status and context|xxx|
+|Changes in the context|xxx|
+|System reaction|xxx|
