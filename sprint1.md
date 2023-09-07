@@ -34,8 +34,17 @@ We present an innovative application that consolidates the process of organizing
 
 ## 6. Business Questions
 
-- [Business Questions](MS4_BQs)
+* [Business Questions](MS4_BQs)
 
 ## 7. VD Map
 
-- [VD Maps](MS4_VDM)
+* [VD Maps](MS4_VDM)
+
+## 8. Functional Scenarios
+
+- [Functional Scenarios](S1_FS)
+
+## 9. Quality Scenarios
+
+- [Quality Scenarios](S1_QS)
+
