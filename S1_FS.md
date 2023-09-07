@@ -1,1 +1,1 @@
-## Quality Scenarios
+## Functional Scenarios
