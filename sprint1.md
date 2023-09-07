@@ -15,3 +15,15 @@ We present an innovative application that consolidates the process of organizing
 ## 3. Context Canvas
 
 - [Context Canvas](MS4_CC)
+
+## 4. Personas
+
+### 4.1 Prospective
+
+* [Persona 1](MS3_Persona_1)
+* [Persona 2](MS3_Persona_2)
+* [Persona 3](MS3_Persona_3)
+
+### 4.2 Analytics
+
+* [Analytics Persona](MS4_AP)
