@@ -27,3 +27,7 @@ We present an innovative application that consolidates the process of organizing
 ### 4.2 Analytics
 
 * [Analytics Persona](MS4_AP)
+
+## 5. Empathy maps
+
+* [Empathy Maps](MS3_EM)
