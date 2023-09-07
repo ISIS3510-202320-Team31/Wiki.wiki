@@ -35,3 +35,7 @@ We present an innovative application that consolidates the process of organizing
 ## 6. Business Questions
 
 - [Business Questions](MS4_BQs)
+
+## 7. VD Map
+
+- [VD Maps](MS4_VDM)
