@@ -52,5 +52,22 @@
 |--|--|
 |Quality attributes| Usability |
 |App status and context| A university professor wants to create an event to give a talk. The main page of the extension shows the most popular events. |
-|Changes in the context| The user cannot identify the functionality of creating an event since he is not very tech savvy. |
+|Changes in the context| The user cannot identify the functionality of creating an event since he is not very tech-savvy. |
 |System reaction| The application should be intuitive and easy to navigate for different levels of experience with technologies. Allowing to find any important functionality in less than 2 clicks. |
+
+
+|Scenario name|9. Accesibility| 
+|--|--|
+|Quality attributes| Accessibility |
+|App status and context| Users with disabilities (e.g., visual impairments) access the application. |
+|Changes in the context| A visually impaired user attempts to create an event using screen reader software. |
+|System reaction| The application should comply with accessibility standards (e.g., WCAG) to ensure that all users, including those with disabilities, can navigate and use the application effectively, with features like alternative text for images. |
+
+|Scenario name|10. User Data Privacy| 
+|--|--|
+|Quality attributes| Privacy and Security |
+|App status and context| The application collects and stores user data for authentication and event management purposes. |
+|Changes in the context| A user is concerned about the privacy of their personal information and event attendance history. |
+|System reaction| The application should implement strong data encryption and clear privacy policies to protect user data and assure users of their data's confidentiality and security.|
+
+
