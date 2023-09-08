@@ -77,3 +77,10 @@ Quality attributes | Reliability, User Experience
 App status and context | An event organizer decides to cancel an event
 Changes in the context | Event participants receive notification of the event cancellation
 System reaction | The app promptly notifies all participants of the event cancellation and initiates the refund process if applicable. It should also update event status accordingly.
+
+Scenario name | 12. Event Privacy
+-- | --
+Quality attributes | Privacy
+App status and context | Event organizers create private events for specific participants
+Changes in the context | Organizers share private event details with selected participants
+System reaction | The app should ensure the privacy and security of private events by restricting access to authorized participants only.
