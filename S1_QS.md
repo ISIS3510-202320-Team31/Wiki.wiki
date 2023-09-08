@@ -71,3 +71,9 @@
 |System reaction| The application should implement strong data encryption and clear privacy policies to protect user data and assure users of their data's confidentiality and security.|
 
 
+Scenario name | 11. Event Cancellation
+-- | --
+Quality attributes | Reliability, User Experience
+App status and context | An event organizer decides to cancel an event
+Changes in the context | Event participants receive notification of the event cancellation
+System reaction | The app promptly notifies all participants of the event cancellation and initiates the refund process if applicable. It should also update event status accordingly.
