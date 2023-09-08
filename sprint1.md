@@ -8,7 +8,7 @@ The main problem is how universities and college students make clubs and events.
 ### 1.2 Proposed solution
 We present an innovative application that consolidates the process of organizing events and facilitates the creation and management of interest-based groups. This approach aims to simplify the experience for both students and the university, making event creation and group formation more accessible. Our goal is to engage a wider range of students, including those who typically don't attend events, by uniting them through shared interests and encouraging greater participation.
 
-### 1.3. Rvenue Model
+### 1.3. Revenue Model
 
 Hive operates as an open-source platform with a commitment to user privacy and an ad-free experience. The primary sources of revenue for Hive are donations from users who value the platform and the responsible selling of anonymized user data.
 
@@ -26,6 +26,10 @@ Hive operates as an open-source platform with a commitment to user privacy and a
 - Hive must be transparent about its data practices, ensuring users are aware of how their data is used and protected.
 - Data selling must strictly adhere to ethical guidelines, protecting user privacy and complying with relevant data protection regulations.
 - Hive should strike a balance between data monetization and user privacy to maintain trust and sustainability.
+
+### 1.4. Value Proposal
+
+Hive is your go-to platform for Uniandes students, offering a one-of-a-kind space for all sorts of important events, whether they're academic gatherings, student initiatives, or even events organized by fellow students. Designed exclusively for the Uniandes Community, Hive provides a distinctive experience for both students and event organizers. It comes packed with user-friendly features that make event creation and participation a breeze, ensuring an engaging and unparalleled experience for all involved, without ads or any other kind of intrusive distractions, and a really intuitive platform.
 
 
 ## 2. PAS
