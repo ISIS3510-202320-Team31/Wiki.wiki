@@ -19,3 +19,5 @@
 
 **FS10:** As a student initiative leader, I want to leverage the Hive application to organize and manage club activities. I will create a group for my student organization, create events, and volunteer opportunities, and allow members to express interest in participating. This functionality streamlines communication within the organization, enhances member engagement, and facilitates efficient event planning.
 
+**FS11:** As a student body representative, I want to harness the hive app to facilitate student participation in university events. I will create a dedicated space for our university's event calendar, where students can easily find information about upcoming events, RSVP, and receive notifications. This feature will help boost student engagement, foster a sense of community, and ensure that no one misses out on the exciting events happening on campus.
+
