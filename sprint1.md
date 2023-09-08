@@ -8,6 +8,26 @@ The main problem is how universities and college students make clubs and events.
 ### 1.2 Proposed solution
 We present an innovative application that consolidates the process of organizing events and facilitates the creation and management of interest-based groups. This approach aims to simplify the experience for both students and the university, making event creation and group formation more accessible. Our goal is to engage a wider range of students, including those who typically don't attend events, by uniting them through shared interests and encouraging greater participation.
 
+### 1.3. Rvenue Model
+
+Hive operates as an open-source platform with a commitment to user privacy and an ad-free experience. The primary sources of revenue for Hive are donations from users who value the platform and the responsible selling of anonymized user data.
+
+> **Data monetization:** Hive responsibly monetizes user data by selling aggregated and anonymized insights to third-party organizations interested in demographic trends, user behavior, or market research.<br> **Donations:** Hive encourages users who find value in the platform to make voluntary donations to support its development and maintenance.
+
+**Benefits**
+
+- Hive remains an open-source project, promoting transparency and community-driven development. 
+- Donations from users who value the platform help sustain Hive's growth and continued improvement.
+- User data is treated with care, and users have the choice to participate in data sharing, aligning with privacy-conscious principles. 
+- Users enjoy an ad-free environment without intrusive advertisements, enhancing their overall experience.
+
+**Considerations**
+
+- Hive must be transparent about its data practices, ensuring users are aware of how their data is used and protected.
+- Data selling must strictly adhere to ethical guidelines, protecting user privacy and complying with relevant data protection regulations.
+- Hive should strike a balance between data monetization and user privacy to maintain trust and sustainability.
+
+
 ## 2. PAS
 
 - [PAS](MS4_PAS)
