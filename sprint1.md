@@ -78,4 +78,4 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 
 ## 10. Work distribution
 
-- [Work distribution]()
+- [Work distribution](S1_WorkDistribution)
