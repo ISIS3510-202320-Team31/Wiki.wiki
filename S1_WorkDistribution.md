@@ -1,3 +1,5 @@
+** The work distribution of the Sprint 1 can be seen in the Projects tab, all the issues and content are there **
+
 # MS2
 
 |  Task   | Tony Montes | Luccas Rojas | Nicolás Rueda | Cristian Sánchez | Daniel Aguilera | Laura Martínez |
