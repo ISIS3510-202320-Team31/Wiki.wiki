@@ -1,4 +1,4 @@
-** The work distribution of the Sprint 1 can be seen in the Projects tab, all the issues and content are there **
+**The work distribution of the Sprint 1 can be seen in the Projects tab, all the issues and the milestone are there**
 
 # MS2
 
