@@ -1,7 +1,7 @@
 ## Quality Scenarios
 |Scenario name|1. Lack on internet when loging|
 |--|--|
-|Quality attributes|No conectivity where the user is|
+|Quality attributes|No connectivity where the user is|
 |App status and context|App is waiting for conectivity to send the login and validate if the user exist in the DB|
 |Changes in the context|User goes to a zone without any wifi network and looses connection|
 |System reaction|The app notifies the user that wifi is needed, and each second it check if there is a connection|
