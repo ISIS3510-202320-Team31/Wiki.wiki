@@ -20,7 +20,7 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 ### Create event view
 ![event_creation](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/a9e75242-7608-4e25-8abf-d802d89a9d9b)
 ### Calendar
-![calendar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8540ec7e-6337-4714-b437-d87c6867622f = 100x20)
+![calendar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8540ec7e-6337-4714-b437-d87c6867622f =100x20)
 
 ## Navigation Patterns
 
