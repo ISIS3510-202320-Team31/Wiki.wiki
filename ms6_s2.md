@@ -4,11 +4,19 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 # UI/UX desing
 
 ## Color palette
-<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9"  width="500" height="400">
 
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9"  width="500" height="400">
+The color palette shown above is going to be used because it represents strongly our proposal.
+
+Blue: Going to be used for special buttons as filters, 
+DarkGray: Dark gray is going to be the color we use for text and highlighted or selected items in our UI so it can have a good contrast with the LightGray, White, and AlmostWhite.
+Yellow: This is the main color of our application because it represents a hive, the main idea we always surround because of the idea of gathering people up in places, such as bees do in their hives.
+AlmostWhite: This color is going to be used for the cards of events and as a general background because yellow can be too bright.
+LightGray: Light gray is going to be used for text and elements that are not selected by the user but can be selected.
 ## Fonts
 
 ## Chosen Icons 
+This symbol stands for a beehive, which is why we created hexagonal shapes resembling a flat design hive. These hexagons have open edges so that when you look at them, your brain naturally completes the shape, giving the icon a modern and futuristic appearance. The beehive represents our project because it's a gathering place for bees to eat and carry out their activities. Similarly, we hope people will come together for the events organized by the community, fostering a sense of togetherness.
 <img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/150bda88-55e8-4705-a9fd-89e2c9753eea"  width="200" height="200">
 
 
