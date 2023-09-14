@@ -10,7 +10,7 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 
 ## Chosen Icons 
 
-![hive_logo](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/acf4f608-4c0b-41d7-bf54-ebd3346c6bd8)
+![logo_hive](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/150bda88-55e8-4705-a9fd-89e2c9753eea)
 
 ## UI Prototype
 ### Log in and sing up
