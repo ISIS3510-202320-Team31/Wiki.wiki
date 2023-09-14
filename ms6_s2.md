@@ -1,0 +1,29 @@
+# Value proposal
+Hive is your go-to platform for Uniandes students, offering a one-of-a-kind space for all sorts of important events, whether they're academic gatherings, student initiatives, or even events organized by fellow students. Designed exclusively for the Uniandes Community, Hive provides a distinctive experience for both students and event organizers. It comes packed with user-friendly features that make event creation and participation a breeze, ensuring an engaging and unparalleled experience for all involved, without ads or any other kind of intrusive distractions, and a really intuitive platform. It differs from other alternatives as WhatsApp thanks to its centralized event system that works with all the Uniandes events. It also provides analytics from the event participation that can feed information to the event creators so they can improve their events and target a more specific audience.
+
+# UI/UX desing
+
+## Color palette
+![hive_color_palette](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9)
+
+## Fonts
+
+## Chosen Icons 
+![HIVE_LOGO](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/50eef7eb-c98a-43b2-a552-e038d230302d)
+
+## UI Prototype
+### Log in and sing up
+![Log_in_mockup](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/26947dd6-3710-4e70-9a65-06b474f1b958)
+### Event list and detail
+![Event_mockup](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/b70f9318-d961-4d6c-87dc-90ce3af939f4)
+### Create event view
+![event_creation](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/a9e75242-7608-4e25-8abf-d802d89a9d9b)
+### Calendar
+![calendar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8540ec7e-6337-4714-b437-d87c6867622f)
+
+## Navigation Patterns
+
+
+
+
+
