@@ -4,23 +4,28 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 # UI/UX desing
 
 ## Color palette
-![hive_color_palette](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9)
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9"  width="500" height="400">
 
 ## Fonts
 
 ## Chosen Icons 
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/150bda88-55e8-4705-a9fd-89e2c9753eea"  width="200" height="200">
 
-![logo_hive](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/150bda88-55e8-4705-a9fd-89e2c9753eea)
 
 ## UI Prototype
 ### Log in and sing up
-![Log_in_mockup](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/26947dd6-3710-4e70-9a65-06b474f1b958)
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/26947dd6-3710-4e70-9a65-06b474f1b958"  width="500" height="450">
+
 ### Event list and detail
-![Event_mockup](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/b70f9318-d961-4d6c-87dc-90ce3af939f4)
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/b70f9318-d961-4d6c-87dc-90ce3af939f4"  width="500" height="450">
+
 ### Create event view
-![event_creation](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/a9e75242-7608-4e25-8abf-d802d89a9d9b)
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/a9e75242-7608-4e25-8abf-d802d89a9d9b"  width="200" height="450">
+
 ### Calendar
-![calendar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8540ec7e-6337-4714-b437-d87c6867622f =100x20)
+
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/8540ec7e-6337-4714-b437-d87c6867622f"  width="200" height="450">
+
 
 ## Navigation Patterns
 
