@@ -44,7 +44,14 @@ The color palette shown above is going to be used because it represents strongly
 
 ## Fonts
 
-TODO: Nicolás
+1) Poppins: This geometric sans-serif font has gained worldwide recognition, with more than 8 billion usages reported last week through the Google Font API. We selected this font for its modern, minimalist design and outstanding legibility. This font is one of the most important because it will be used to present text which will be extremely easy to read.
+https://fonts.google.com/specimen/Poppins/tester
+
+2) Montserrat: This is the most popular font we choose, with almost 10 billion usages in the past week via Google Fonts. We opted for this font due to its elegant typography and geometric style. Reading content in Montserrat imparts a friendly and accessible vibe to the text, which is very important in order to make the user feel good navigating throug the app, exploring the menus, and searching for new activities to do with new people.
+https://fonts.google.com/specimen/Montserrat/tester
+
+3) Jost: This is our last and secret font, a sans-serif based font with has a unique style which communicates originality and creativity, the same we want to trasmit with our app. With fewer than 300 million users, Jost serves as our app's hidden gem, because it is a not known font that has so many details that symbolize the overall quality of the font, which is what we want to transfer to the user while using our app.
+https://fonts.google.com/specimen/Jost/tester
 
 ## Chosen Icons 
 This symbol stands for a beehive, which is why we created hexagonal shapes resembling a flat design hive. These hexagons have open edges so that when you look at them, your brain naturally completes the shape, giving the icon a modern and futuristic appearance. The beehive represents our project because it's a gathering place for bees to eat and carry out their activities. Similarly, we hope people will come together for the events organized by the community, fostering a sense of togetherness.
