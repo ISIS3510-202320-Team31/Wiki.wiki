@@ -53,6 +53,7 @@ https://fonts.google.com/specimen/Montserrat/tester
 3) Jost: This is our last and secret font, a sans-serif based font with has a unique style which communicates originality and creativity, the same we want to trasmit with our app. With fewer than 300 million users, Jost serves as our app's hidden gem, because it is a not known font that has so many details that symbolize the overall quality of the font, which is what we want to transfer to the user while using our app.
 https://fonts.google.com/specimen/Jost/tester
 
+
 ## Chosen Icons 
 This symbol stands for a beehive, which is why we created hexagonal shapes resembling a flat design hive. These hexagons have open edges so that when you look at them, your brain naturally completes the shape, giving the icon a modern and futuristic appearance. The beehive represents our project because it's a gathering place for bees to eat and carry out their activities. Similarly, we hope people will come together for the events organized by the community, fostering a sense of togetherness.
 
