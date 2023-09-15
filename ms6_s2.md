@@ -5,7 +5,25 @@ TODO: Luccas (expandir)
 
 ## Existing Solutions
 
-TODO: Laura
+### Email:
+
+Group Creation: University administrators or student group leaders can use email to create specific distribution lists for each group or event. For example, a study group or an event organizing committee could have its own mailing list.
+Invitations and Communications: To invite students to join a group or participate in an event, personalized emails can be sent. Additionally, email is useful for sending reminders, sharing important details, and keeping members informed.
+
+### WhatsApp:
+
+WhatsApp Groups: WhatsApp groups can be created for students in a class, members of a club, or event participants. These groups allow for fast and direct communication and can be used to share information, files, and links related to the group or event.
+Announcements and Reminders: Group administrators can send important announcements and reminders through WhatsApp. This is useful to ensure that everyone is aware of dates, meetings, or last-minute changes.
+
+### Bloque Neon:
+
+Event Publication: The Bloque Neon platform is a good option for publishing university events. Organizers can create events on the platform's calendar, specify details, dates, and locations, and allow students to register or sign up for them.
+Class Groups: Courses on Bloque Neon can have online discussion forums or groups. These groups are useful for students to collaborate on projects, share resources, and help each other.
+
+### Voice-to-Voice Communication:
+
+Meetings and Planning Sessions: Voice-to-voice communication can be conducted through phone calls, video calls, or in-person meetings. This is especially useful for discussing critical details of groups or events, such as planning, task assignment, and decision-making.
+Announcements at Live Events: During in-person events or meetings, organizers can use voice communication to make important announcements or provide instructions to participants.
 
 # UI/UX desing
 
