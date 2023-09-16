@@ -120,5 +120,7 @@ Description: This section contains the events that were taken during the month. 
 Description: This section contains and shows the profile information of the user.
 
 
+The navigation can be tested in the following link.
 
+https://www.figma.com/file/QcIynn5S1RdGkYRyYmqV4S/Hive?type=design&node-id=0%3A1&mode=design&t=4eHmEsSfpUAt1a3l-1
 
