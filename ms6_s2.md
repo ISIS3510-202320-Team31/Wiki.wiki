@@ -105,7 +105,20 @@ Finally, this view aims to display to users the events they plan to attend or ha
 
 ## Navigation Patterns
 
-TODO: Daniel
+The bottom navigation bar is a consistent feature throughout the app, providing quick access to key sections. Here's what each icon represents:
+
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/f5f89476-557b-4040-99b2-e31f51cdf4b1)
+
+
+[Home]: [Home Page]
+Description: This section includes the list of currently available events and the search bar.
+[Add]: [Event Creation Page]
+Description: This section is the event creation form which includes all the details regarding the necessary information to create an event.
+[Calendar]: [Calendar Page]
+Description: This section contains the events that were taken during the month. It shows a calendar that has all that information.
+[Profile]: [Profile Page]
+Description: This section contains and shows the profile information of the user.
+
 
 
 
