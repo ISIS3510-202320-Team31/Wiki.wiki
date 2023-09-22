@@ -9,9 +9,11 @@ In the context of Uniandes, Hive's Smart Feature represents an innovative idea t
 
 ## Context-Aware-System Feature
 
+## Use of sensors
 
+Our application will utilize sensors, such as the camera, to provide users with useful features. The primary feature we aim to develop is the ability to share an event with your friends via QR codes. This means that when you create an event and your friends are nearby, you can easily share the event. This functionality is beneficial not only to students but also to teachers and university staff in general. They can use this tool to efficiently share their events with students through slides, posters, or other creative methods. 
 
-## Sensor Feature
+This adds value to our app as it introduces a fresh and innovative way to share events with others, facilitating more extensive and faster event communication within the community. The concept is that people can use these QR codes to devise their creative solutions for inviting attendees to their events, such as incorporating the QR code into event magazines, stickers, posters, or other imaginative approaches.
 
 
 
