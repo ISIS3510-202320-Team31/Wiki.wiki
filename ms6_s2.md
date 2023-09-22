@@ -69,7 +69,7 @@ Regarding the design, a simple and intuitive approach is suggested, based on a f
 
 
 ### Log in and sing up
-<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/26947dd6-3710-4e70-9a65-06b474f1b958"  width="500" height="450">
+<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/4824d310-be9e-40f3-91e3-4984f0bda0d3" width="500" height="450">
 
 Regarding the login and registration process, a form-based interface is employed, requesting primarily three pieces of information: the user's username or email and password. This setup makes it straightforward for users to log in. For the application's registration, we may use either the university's login API directly or perform registration directly through the platform.
 
