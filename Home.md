@@ -33,4 +33,5 @@
 
 ## [Micro Sprint 6](ms6_s2)
 
+## [Micro Sprint 7](ms7_s2)
 
