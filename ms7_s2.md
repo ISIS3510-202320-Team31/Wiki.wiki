@@ -3,7 +3,9 @@ Hive is your go-to platform for Uniandes students, offering a one-of-a-kind spac
 
 ## Smart Feature
 
+Hive's Smart Feature offers a distinctive value proposition by delivering personalized event recommendations and targeted event tagging. Users, including students and event organizers, benefit from a streamlined event discovery process that considers their interests and past engagement, saving them time and connecting them with like-minded participants. Event creators can effectively promote their events to a highly relevant audience through tag-based categorization of events, increasing attendance rates and event success. Hive's commitment to enhancing the event experience and community building sets it apart as the go-to platform for diverse event recommendations and promotions. 
 
+In the context of Uniandes, Hive's Smart Feature represents an innovative idea that can profoundly impact the university community. This revolutionary idea uses the latest technology to create a more personalized and efficient event discovery ecosystem. Uniandes students, who often have rigorous academic schedules and extracurricular activities, stand to benefit immensely from a platform that tailors event recommendations to their unique preferences. By connecting students with events that align with their academic pursuits, hobbies, and personal interests, Hive creates a community of event personalized promotion in an exclusive way that current options definitely don't have (uniandes email, and other uniandes platforms). Moreover, the ability of event organizers within Uniandes to precisely target their events to the right audience enhances the overall quality of university life. This innovation has the potential to transform Uniandes into a vibrant hub of knowledge exchange, cultural enrichment, and social connection, making it an invaluable tool for students and event organizers.
 
 ## Context-Aware-System Feature
 
