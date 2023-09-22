@@ -44,17 +44,19 @@ Announcements at Live Events: During in-person events or meetings, organizers ca
 ## Color palette
 <img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/5559543d-4288-42b5-af88-604beb1014d9"  width="500" height="400">
 
-The color palette shown above is going to be used because it represents strongly our proposal.
+The color palette shown above has been carefully chosen to align with the core message and user experience we aim to convey through our application. Each color serves a specific purpose in enhancing the visual language and interaction with our platform:
 
-**Blue**: Going to be used for special buttons as filters or special options.
+1. **Blue**: We have opted to use the color blue strategically, primarily for special buttons like filters or unique options within our user interface. Blue is often associated with trust and reliability, making it an ideal choice for elements that require user interaction and attention. Its calming effect also complements our design approach by encouraging a sense of ease and confidence in navigating our application.
 
-**DarkGray**: Dark gray is going to be the color we use for text and highlighted or selected items in our UI so it can have a good contrast with the LightGray, White, and AlmostWhite.
+2. **Dark Gray**: Dark gray plays a crucial role in our color palette by being the primary color for text and highlighting selected items in the UI. This choice is made to ensure excellent readability and maintain a strong contrast with lighter colors such as Light Gray, White, and Almost White. The high contrast enhances accessibility and ensures that users can easily discern important information and selected elements.
 
-**Yellow**: This is the main color of our application because it represents a hive, the main idea we always surround because of the idea of gathering people up in places, such as bees do in their hives.
+3. **Yellow**: Yellow takes center stage as the main color in our palette, symbolizing the concept of a hive. Our application revolves around the idea of bringing people together, much like bees in a hive collaborate and gather. Yellow represents warmth, positivity, and unity, aligning perfectly with our core values and mission. By using yellow as a primary color, we aim to convey a sense of belonging and community to our users.
 
-**AlmostWhite**: This color is going to be used for the cards of events and as a general background because yellow can be too bright.
+4. **Almost White**: Almost White is a supporting color chosen for several elements within the application, particularly as the background for event cards. While yellow is our dominant color, it can be overly bright when used extensively. Almost White serves as a more subdued and gentle background, ensuring that the content remains easily readable and pleasant to view while maintaining a cohesive and harmonious design.
 
-**LightGray**: Light gray is going to be used for text and elements that are not selected by the user but can be selected.
+5. **Light Gray**: Light Gray finds its place in our palette as a secondary color, employed for text and elements that are not currently selected by the user but remain selectable. Its subtle presence allows for a clear distinction between selected and non-selected items, contributing to an intuitive user experience without overwhelming the interface.
+
+In summary, our color palette has been thoughtfully curated to create a visually appealing and user-friendly environment. Each color choice serves a specific purpose in enhancing the user experience, from guiding interactions to reinforcing the core concept of community and collaboration, all while maintaining readability and accessibility throughout the application.
 
 ## Fonts
 
