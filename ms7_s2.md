@@ -11,9 +11,11 @@ In the context of Uniandes, Hive's Smart Feature represents an innovative idea t
 
 ## Use of sensors
 
-Our application will utilize sensors, such as the camera, to provide users with useful features. The primary feature we aim to develop is the ability to share an event with your friends via QR codes. This means that when you create an event and your friends are nearby, you can easily share the event. This functionality is beneficial not only to students but also to teachers and university staff in general. They can use this tool to efficiently share their events with students through slides, posters, or other creative methods. 
+Our application will make use of sensors like the camera to offer users some helpful features. One of the main features we're working on is the ability to easily share events with your friends using QR codes. So, when you create an event and your friends are close by, you can quickly share it with them. This feature isn't just handy for students; it's also useful for teachers and university staff. They can use our tool to efficiently share their events with students using slides, posters, or other creative methods.
 
-This adds value to our app as it introduces a fresh and innovative way to share events with others, facilitating more extensive and faster event communication within the community. The concept is that people can use these QR codes to devise their creative solutions for inviting attendees to their events, such as incorporating the QR code into event magazines, stickers, posters, or other imaginative approaches.
+This feature brings added value to our app because it introduces a new and innovative way to share events with others. This, in turn, makes event communication within the community more extensive and faster. The idea is that people can use these QR codes in creative ways to invite attendees to their events, like including the QR code in event magazines, stickers, posters, or other imaginative approaches.
+
+Another sensor we plan to use is GPS, as mentioned earlier in the Context Aware System. Enabling GPS will help users receive notifications when they're near the university, allowing them to invite others to campus events. This is valuable too because it enhances the app's impact on users through the notification system, reminding them of the various events they can attend, have fun, learn, and meet new people in their daily lives.
 
 
 
