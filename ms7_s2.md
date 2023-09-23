@@ -168,7 +168,7 @@ The icons that are not explicitly described in the application serve in broad st
 
 ## App implementation
 
-## Kotlin implementation
+### Kotlin implementation
 
 * https://youtube.com/shorts/3a9oNxAMeUY
 
