@@ -142,3 +142,13 @@ The navigation can be tested in the following link.
 
 https://www.figma.com/file/QcIynn5S1RdGkYRyYmqV4S/Hive?type=design&node-id=0%3A1&mode=design&t=4eHmEsSfpUAt1a3l-1
 
+## List of app icons
+The icons that are not explicitly described in the application serve in broad strokes to the navigation of the application, a view of what they represent. Here we can find the following ones:
+|**Icon**|**Description**|
+|----|----|
+|<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c7a74a4a-67ae-4255-8c09-52aaf79b77e6"  width="50" height="60">| **Home icon:** With this we want to present the main part of the application where the search of events will be found.|
+|<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/9e774190-8544-458d-a75d-988fe3fb0b93"  width="50" height="60">| **Search icon:** In this text field we can filter events both by name and tags.|
+|<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/2e62d24b-cb39-4ae4-b134-f60fc2607888"  width="50" height="60">| **Create icon:** It shows us a form where we can find all the customizable information for the creation of a new event.|
+|<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/3a447917-c998-4854-a9c9-0c6c88631cb1"  width="50" height="60">| **Calendar icon:** This will display the calendar of events that the user has registered. By date it groups the events to have a better perception of these.|
+|<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/5c43fd19-c433-44f9-b0fa-d2558f6b17d0"  width="50" height="60">| **User icon:** Redirects to the general information part of the user's profile. Here we find profile picture, name, email and relevant information about the application.|
+
