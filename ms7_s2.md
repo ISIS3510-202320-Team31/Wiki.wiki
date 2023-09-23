@@ -166,3 +166,9 @@ The icons that are not explicitly described in the application serve in broad st
 |<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/3a447917-c998-4854-a9c9-0c6c88631cb1"  width="50" height="60">| **Calendar icon:** This will display the calendar of events that the user has registered. By date it groups the events to have a better perception of these.|
 |<img src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/5c43fd19-c433-44f9-b0fa-d2558f6b17d0"  width="50" height="60">| **User icon:** Redirects to the general information part of the user's profile. Here we find profile picture, name, email and relevant information about the application.|
 
+## App implementation
+
+## Kotlin implementation
+
+* https://youtube.com/shorts/3a9oNxAMeUY
+
