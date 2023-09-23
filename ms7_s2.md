@@ -26,20 +26,28 @@ Another sensor we plan to use is GPS, as mentioned earlier in the Context Aware 
 Group Creation: University administrators or student group leaders can use email to create specific distribution lists for each group or event. For example, a study group or an event organizing committee could have its own mailing list.
 Invitations and Communications: To invite students to join a group or participate in an event, personalized emails can be sent. Additionally, email is useful for sending reminders, sharing important details, and keeping members informed.
 
+Hive App: We focus on having an application that allows us to announce events to all students in an easy way, in which it is not necessary to have the email address of each participant, but only to publish the event on a global network.
+
 ### WhatsApp:
 
 WhatsApp Groups: WhatsApp groups can be created for students in a class, members of a club, or event participants. These groups allow for fast and direct communication and can be used to share information, files, and links related to the group or event.
 Announcements and Reminders: Group administrators can send important announcements and reminders through WhatsApp. This is useful to ensure that everyone is aware of dates, meetings, or last-minute changes.
+
+Hive App: Our app aims to unify students and provide them with personalized groups to find people for events or activities they want. In the use of the app this is a great differentiator since there are WhatsApp groups that seek to be for the entire public, but to be part of it you have to be invited, which is not easy in most cases finding the admins. Also, we advise the users when the link changes, or there are last minute changes.
 
 ### Bloque Neon:
 
 Event Publication: The Bloque Neon platform is a good option for publishing university events. Organizers can create events on the platform's calendar, specify details, dates, and locations, and allow students to register or sign up for them.
 Class Groups: Courses on Bloque Neon can have online discussion forums or groups. These groups are useful for students to collaborate on projects, share resources, and help each other.
 
+Hive App: Our core is having and app which is easy to create and join events for all the users. We want to make it easier to the user to manage the events he joins, to have a view which is a platforms calendar that shows all the events that I am subscribed in each day.
+
 ### Voice-to-Voice Communication:
 
 Meetings and Planning Sessions: Voice-to-voice communication can be conducted through phone calls, video calls, or in-person meetings. This is especially useful for discussing critical details of groups or events, such as planning, task assignment, and decision-making.
 Announcements at Live Events: During in-person events or meetings, organizers can use voice communication to make important announcements or provide instructions to participants.
+
+Hive App: We do not want to use voice to voice communication because we find it difficult to transmit information between people, in addition to being a very slow process in case a large number of users need to be informed of a new event, or a change in an existing event.
 
 # UI/UX desing
 
