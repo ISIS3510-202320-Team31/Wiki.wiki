@@ -172,3 +172,6 @@ The icons that are not explicitly described in the application serve in broad st
 
 * https://youtube.com/shorts/3a9oNxAMeUY
 
+### Flutter implementation
+
+* https://youtu.be/eZRq3dHnLH0
