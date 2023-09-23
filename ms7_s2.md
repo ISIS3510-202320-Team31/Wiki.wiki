@@ -13,8 +13,6 @@ Hive, our versatile app, now offers a context-aware feature that employs GPS tec
 
 GPS Precision: Hive's context-aware feature utilizes GPS precision to track your real-time location. When you enter predefined areas, such as university campuses or event venues, it recognizes your proximity.
 
-Smart Reminders: The app sends reminders ahead of each scheduled event, helping you plan your day effectively and ensuring you don't miss out on events you wish to attend.
-
 In essence, the integration of GPS technology into Hive's Context-Aware Event Notifications transforms the app into a dynamic and context-sensitive tool. It uses your real-time location to provide you with event information that is not only highly relevant but also precisely tailored to your current surroundings. This GPS-driven approach enhances the overall event discovery experience, ensuring you stay well-informed and engaged with the events happening in your immediate vicinity.
 
 ## Use of sensors
