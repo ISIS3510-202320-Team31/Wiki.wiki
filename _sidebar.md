@@ -10,7 +10,7 @@
   - [MS4](ms4_s1)
 ---
 - [Sprint 2](sprint2)
-  - [Micro Sprint 6](ms6_s2)
-  - [Micro Sprint 7](ms7_s2)
+  - [MS6](ms6_s2)
+  - [MS7](ms7_s2)
 ---
 - [Sidebar](_sidebar)
