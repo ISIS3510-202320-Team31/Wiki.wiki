@@ -11,7 +11,7 @@ In the context of Uniandes, Hive's Smart Feature represents an innovative idea t
 
 Hive, our versatile app, now offers a context-aware feature that employs GPS technology to enhance the event experience. This feature automatically detects the location of the phone and provides event notifications relevant to the surroundings. Here's how it works:
 
-GPS Precision: Hive's context-aware feature utilizes GPS precision to track your real-time location. When you enter predefined areas, such as university campuses or event venues, it recognizes your proximity.
+GPS Precision: Hive's context-aware feature utilizes GPS precision to track your real-time location. When you enter predefined areas, such as university campuses, it recognizes your proximity and send you notifications related to events near your area
 
 In essence, the integration of GPS technology into Hive's Context-Aware Event Notifications transforms the app into a dynamic and context-sensitive tool. It uses your real-time location to provide you with event information that is not only highly relevant but also precisely tailored to your current surroundings. This GPS-driven approach enhances the overall event discovery experience, ensuring you stay well-informed and engaged with the events happening in your immediate vicinity.
 
