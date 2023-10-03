@@ -20,3 +20,14 @@
 7. How much attendance does a specific event have?
 > This question aims to provide the user with relevant information about how many persons will attend an event that the user is interested in. This can help the user decide if assisting an event can be fulfilling or not.
 
+
+## Analytics Pipeline
+
+- [Analytics Pipeline](S2_A.+Pipeline)
+
+## Architectural Design
+
+- [Architectural Design](S2_AD)
+
+
+
