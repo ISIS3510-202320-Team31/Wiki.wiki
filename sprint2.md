@@ -17,6 +17,6 @@
 6. What are the events I would like the most on this app based on my interactions?
 > This question improves the user experience because it allows him to seek relevant events that serve his interests. 
 
-7. How much assistance does a specific event have?
+7. How much attendance does a specific event have?
 > This question aims to provide the user with relevant information about how many persons will attend an event that the user is interested in. This can help the user decide if assisting an event can be fulfilling or not.
 
