@@ -29,5 +29,9 @@
 
 - [Architectural Design](S2_AD)
 
+## Implemented features
+
+- [Implemented features](S2_IF)
+
 
 
