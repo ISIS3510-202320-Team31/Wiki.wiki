@@ -5,6 +5,10 @@
 <p align="center">
   <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/5683f28b-4aab-438c-827c-e4f367702e11">
   <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/1aadbf45-c51c-4fac-866d-6a8d0a95d3aa">
+  <img width="15%" src="https://w0.peakpx.com/wallpaper/20/604/HD-wallpaper-black-screen-solid-dark-plain-all-phone-pure-noir-colors.jpg">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/5683f28b-4aab-438c-827c-e4f367702e11">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/1aadbf45-c51c-4fac-866d-6a8d0a95d3aa">
+
 </p>
 
 The purpose of this feature is to give users the possibility to share an event quickly. For this we use QR codes that automatically open the view of a specific event. This can be done by means of the device's camera.
