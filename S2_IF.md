@@ -12,7 +12,7 @@ The purpose of this feature is to give users the possibility to share an event q
 This functionality can be seen in the QR icon to the left of the logo and in the main part of the application (To read QR codes). In order to share an event, a code is generated when accessing the event details. This allows to link the QR with the event.
 
 ## 2. Type 2 question - feature
-### User history
+### 2.1 User history
 <p align="center">
    <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/618dc1fb-4ded-4e17-8472-56025cc2f4d6">
    <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/ddd92096-46b9-489f-b653-159c6853cb8e">
@@ -22,7 +22,15 @@ The type 2 question that we answer with this feature is: _**What are the last ev
 
 To answer this question we show all past events that the user joined sorted by date from the most recent to the oldest. In addition, we show the event detail to see the event information. However, the functionality of the "join" or "leave" button is removed since these are events that have already happened.
 
-## 3. Contex Aware - feature
+### 2.2 Number of participants of an event
+<p align="center">
+   <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/dc066761-c505-4f32-a0b7-3b08f6252574">
+</p>
+The type 2 question that we answer with this feature is: _**question...**_
+
+To answer this question...
+
+## 3. Context Aware - feature
 ### ...
 <p align="center">
   <img width="15%" src="">
@@ -54,12 +62,20 @@ Note that no information related to the application will be shown to a user who 
 
 ### 6.2 User profile
 <p align="center">
-  <img width="15%" src="">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/7458ef3e-9b1f-4195-b16f-b93d8ae103fb">
 </p>
+
+In the profile view we make requests to the backend of the application to access the user's information and display it. We obtain the user detail and show information related to the account with which the session started (name and email). On the other hand, we show the user's participation by means of the number of total events in which the user has participated.
 
 ### 6.2 User activities
 <p align="center">
-  <img width="15%" src="">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/5ae01255-440f-4689-8362-0dda0592ba05">
 </p>
+
+In the activity view, closely related to the user's history, it allows to see the active events to which the user has subscribed sorted by date from the most recent event to the most distant event.
+
+In this feature we use 2 services from the application backend. Get active events of a user sorted by date and get the detail of an event. 
+
+With this we can give the user an easy way to access the registered events to see their information, share it or simply decide not to participate in the previously registered event.
 
 
