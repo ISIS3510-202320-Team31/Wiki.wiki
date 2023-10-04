@@ -43,7 +43,8 @@ To answer this question...
 For this feature Hive app sends notifications when the user's device, with their explicit consent, enters a predefined geographical area around Uniandes, utilizing location services and geofencing technology. This feature tracks the user's proximity to Uniandes and triggers notifications accordingly, requiring responsible data handling, privacy protection, and battery optimization to ensure an accurate, user-friendly, and ethically sound experience. It is context aware due to the fact that takes into account the surroundings and the user's location
 
 ## 4. Smart feature
-### ...
+The smart feature is represented in the feed of the application, the displayed Events in the feed are based on the user most inscribed events tags. It's developed based on the "most liked" tags of the user and returned by an endpoint of the backend, it corresponds to the "Home" page of the app.
+
 <p align="center">
   <img width="15%" src="">
 </p>
