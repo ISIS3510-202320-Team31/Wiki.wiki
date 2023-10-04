@@ -33,7 +33,7 @@ To answer this question...
 ## 3. Context Aware - feature
 ### Notification when the user is close to the University
 <p align="center">
-  <img width="15%" src="">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/d1309571-d456-4c21-882b-a0bf69eb580e">
 </p>
 
 ## 4. Smart feature
