@@ -18,7 +18,9 @@ This functionality can be seen in the QR icon to the left of the logo and in the
    <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/ddd92096-46b9-489f-b653-159c6853cb8e">
 </p>
 
+The type 2 question that we answer with this feature is: _**What are the last events I attended in the last month?**_
 
+To answer this question we show all past events that the user joined sorted by date from the most recent to the oldest. In addition, we show the event detail to see the event information. However, the functionality of the "join" or "leave" button is removed since these are events that have already happened.
 
 ## 3. Contex Aware - feature
 ### ...
@@ -35,8 +37,12 @@ This functionality can be seen in the QR icon to the left of the logo and in the
 ## 5. User authentication - feature
 ### Login
 <p align="center">
-  <img width="15%" src="">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/2ee9aedf-8ac7-4cca-88ae-325cdaac8812">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/e9ae5c1f-70e1-4613-8b7b-16ebe5c2200a">
+  <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/0c8c6fe9-7f71-479e-8927-ef8e152e781c">
 </p>
+
+
 
 ## 6. External services - features
 ### 6.1 User registration
