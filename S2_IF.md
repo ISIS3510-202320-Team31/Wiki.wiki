@@ -36,6 +36,8 @@ To answer this question...
   <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/d1309571-d456-4c21-882b-a0bf69eb580e">
 </p>
 
+For this feature Hive app sends notifications when the user's device, with their explicit consent, enters a predefined geographical area around Uniandes, utilizing location services and geofencing technology. This feature tracks the user's proximity to Uniandes and triggers notifications accordingly, requiring responsible data handling, privacy protection, and battery optimization to ensure an accurate, user-friendly, and ethically sound experience. It is context aware due to the fact that takes into account the surroundings and the user's location
+
 ## 4. Smart feature
 ### ...
 <p align="center">
