@@ -31,7 +31,7 @@ The type 2 question that we answer with this feature is: _**question...**_
 To answer this question...
 
 ## 3. Context Aware - feature
-### ...
+### Notification when the user is close to the University
 <p align="center">
   <img width="15%" src="">
 </p>
