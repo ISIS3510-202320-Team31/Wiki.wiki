@@ -33,5 +33,9 @@
 
 - [Implemented features](S2_IF)
 
+## Ethic component video
+
+- [Video](https://www.youtube.com/watch?v=D6W8REiPCDc)
+
 
 
