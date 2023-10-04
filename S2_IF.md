@@ -42,7 +42,9 @@ To answer this question we show all past events that the user joined sorted by d
   <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/0c8c6fe9-7f71-479e-8927-ef8e152e781c">
 </p>
 
+In this feature we do a simple implementation of a login with a username and password to know which user is entering the application. Here we do checks for both empty and non-existent user or incorrect information as you can see in the images. On the other hand, it allows an unregistered user to go to the account creation section.
 
+Note that no information related to the application will be shown to a user who is not logged in.
 
 ## 6. External services - features
 ### 6.1 User registration
