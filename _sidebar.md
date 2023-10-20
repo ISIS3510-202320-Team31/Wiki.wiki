@@ -13,4 +13,6 @@
   - [MS6](ms6_s2)
   - [MS7](ms7_s2)
 ---
+- [Sprint 3](sprint3)
+  - [MS10](ms10_s3)
 - [Sidebar](_sidebar)
