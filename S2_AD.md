@@ -2,22 +2,8 @@
 
 ![Architectural Design](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/02c0f56b-cb02-473f-97ec-71745f600092)
 
-Source layer: This layer contains the data sources, such as databases, APIs, and other systems. The source layer is responsible for providing access to the data in a way that is independent of the other layers.
 
-Model layer: This layer contains the business logic of the system. It is responsible for transforming the data from the source layer into a format that can be used by the analytics layer. The model layer may also contain caching and other performance-enhancing features.
-
-Analytics layer: This layer is responsible for providing insights into the data. It may contain dashboards, reports, and other tools for data visualization and analysis.
-
-This architecture has a number of advantages, including:
-
-Separation of concerns: The separation of the system into three layers makes it easier to develop, maintain, and scale. Each layer can be developed and maintained independently, and the system can be scaled by adding more resources to the appropriate layer.
-Flexibility: The architecture is flexible enough to accommodate a variety of data sources and analytics tools. The source layer can be easily changed to support new data sources, and the analytics layer can be easily changed to support new analytics tools.
-Performance: The architecture can be optimized for performance by caching data in the model layer and using other performance-enhancing features.
-The image also shows a connection between the analytics layer and the dashboard. This connection allows the dashboard to display data from the analytics layer.
-
-Overall, the architectural design you provided is a well-designed and flexible architecture that can be used to build a variety of data-driven systems.
-
-Rationale:
+# Rationale:
 
 This architecture is well-suited for systems that need to provide insights into large amounts of data. The separation of concerns makes it easier to manage and scale the system, and the flexibility of the architecture allows it to be adapted to a variety of data sources and analytics tools.
 
