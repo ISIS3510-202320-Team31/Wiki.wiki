@@ -33,8 +33,10 @@ As it is seen, the analytics layer contains two dashboards: Crashlytics Dashboar
 The analytics layer can also be used to perform more advanced analytics. This can be used to identify trends, patterns, and correlations in the data that would not be evident from simple visualization.
 
 
-- Source Layer [Tony]
+- Source Layer
 
+
+This layer contains the data sources, such as databases, APIs, and other system required by the app. The source layer is responsible for providing access to the data in a way that is independent of the other layer. The Django Backend service is in charge of business logic and validation before accessing the DB, and Also provides processing required by the app. A Relational DB is required for the type of data stored and required by Hive. 
 
 - Service Adapter [Luccas]
 
