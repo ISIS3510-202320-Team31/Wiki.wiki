@@ -51,7 +51,9 @@ With this design pattern we seek to create a single instance of an object that a
 The repository component acts as an intermediate layer between the application and the data source, such as a database. Its main function is to abstract data access and provide an interface that allows the application to interact with data independently of the underlying source. This simplifies data management, enhances modularity, and makes unit testing easier, as the data access logic is encapsulated within the repository.
 
 
-- Factory [Laura]
+- Factory
+
+The factory component is responsible for creating and providing specific objects or components throughout the application. It functions as a factory that dynamically produces instances of classes or components, based on the provided parameters or internal logic. This allows for flexibility and encapsulation, as the creation details are hidden from the client requesting the component. In this way, the factory component simplifies object creation and manages complexity, promoting code reuse and effective organization within the system.
 
 
 - MVVM [Nicolas]
