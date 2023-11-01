@@ -36,7 +36,7 @@ The analytics layer can also be used to perform more advanced analytics. This ca
 - Source Layer
 
 
-This layer contains the data sources, such as databases, APIs, and other system required by the app. The source layer is responsible for providing access to the data in a way that is independent of the other layer. The Django Backend service is in charge of business logic and validation before accessing the DB, and Also provides processing required by the app. A Relational DB is required for the type of data stored and required by Hive. 
+This layer contains the data sources, such as databases, APIs, and other systems required by the app. The source layer is responsible for providing access to the data in a way that is independent of the other layer. The Django Backend service is in charge of business logic and validation before accessing the DB, and also provides processing required by the app. A Relational DB is required for the type of data stored and required by Hive. 
 
 - Service Adapter 
 
@@ -44,7 +44,7 @@ In Flutter, a service adapter is employed to fetch data from the repository and 
 
 - Singleton
 
-With this design pattern we seek to create a single instance of an object that allows access to data by http requests.For this we use Retrofit with the Lazy extension that allows to deliver the same information of an object from the first time it was created and ensure the same connection for all the classes that require it.
+With this design pattern, we seek to create a single instance of an object that allows access to data by http requests.For this we use Retrofit with the Lazy extension that allows us to deliver the same information of an object from the first time it was created and ensure the same connection for all the classes that require it.
 
 - DTO
 
@@ -65,6 +65,8 @@ The repository component acts as an intermediate layer between the application a
 The factory component is responsible for creating and providing specific objects or components throughout the application. It functions as a factory that dynamically produces instances of classes or components, based on the provided parameters or internal logic. This allows for flexibility and encapsulation, as the creation details are hidden from the client requesting the component. In this way, the factory component simplifies object creation and manages complexity, promoting code reuse and effective organization within the system.
 
 
-- MVVM [Nicolas]
+- MVVM 
+
+This model uses the Model-View-ViewModel pattern to separate the application's business and presentation logic from its user interface. We decided to use this to separate all the views and models, which means that when my model needs to change, it does it without the view to change, and the same work vice-versa.
 
 
