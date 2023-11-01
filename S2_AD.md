@@ -26,7 +26,11 @@ This architecture is well-suited for systems that need to provide insights into 
 ---
 Backlog (describir cada component y por que)
 
-- Analytics Layer [Daniel]
+- Analytics Layer
+
+The analytics layer in the architectural design diagram is the layer that is responsible for gathering and analyzing data. It is where data is processed in order to extract insights and answer business questions.
+As it is seen, the analytics layer contains two dashboards: Crashlytics Dashboard and Performance Dashboard. These dashboards are used to visualize and analyze data related to software crashes and performance.
+The analytics layer can also be used to perform more advanced analytics. This can be used to identify trends, patterns, and correlations in the data that would not be evident from simple visualization.
 
 
 - Source Layer [Tony]
