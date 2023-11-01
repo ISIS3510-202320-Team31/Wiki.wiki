@@ -38,6 +38,7 @@ The analytics layer can also be used to perform more advanced analytics. This ca
 This layer contains the data sources, such as databases, APIs, and other system required by the app. The source layer is responsible for providing access to the data in a way that is independent of the other layer. The Django Backend service is in charge of business logic and validation before accessing the DB, and Also provides processing required by the app. A Relational DB is required for the type of data stored and required by Hive. 
 
 - Service Adapter [Luccas]
+
 In Flutter, a service adapter is employed to fetch data from the repository and populate Data Transfer Objects (DTOs). This is made possible through the utilization of Data Access Objects (DAOs), which leverage the service adapter to transform backend responses into DTOs. This approach empowers various DAOs to access information from the backend and seamlessly convert it from JSON format into DTO objects.
 
 - Singleton
