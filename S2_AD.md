@@ -36,6 +36,7 @@ Backlog (describir cada component y por que)
 
 
 - Singleton
+
 With this design pattern we seek to create a single instance of an object that allows access to data by http requests.For this we use Retrofit with the Lazy extension that allows to deliver the same information of an object from the first time it was created and ensure the same connection for all the classes that require it.
 
 
@@ -46,6 +47,7 @@ With this design pattern we seek to create a single instance of an object that a
 
 
 - Repository
+
 The repository component acts as an intermediate layer between the application and the data source, such as a database. Its main function is to abstract data access and provide an interface that allows the application to interact with data independently of the underlying source. This simplifies data management, enhances modularity, and makes unit testing easier, as the data access logic is encapsulated within the repository.
 
 
