@@ -21,3 +21,32 @@ Overall, the architectural design you provided is a well-designed and flexible a
 Rationale:
 
 This architecture is well-suited for systems that need to provide insights into large amounts of data. The separation of concerns makes it easier to manage and scale the system, and the flexibility of the architecture allows it to be adapted to a variety of data sources and analytics tools.
+
+
+---
+Backlog
+
+- Analytics Layer (describir cada component y por que)
+
+
+- Source Layer
+
+
+- Service Adapter
+
+
+- Singleton
+
+
+- DTO
+
+
+- Repository
+
+
+- Factory
+
+
+- MVVM
+
+
