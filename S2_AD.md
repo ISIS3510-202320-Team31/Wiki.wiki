@@ -23,6 +23,7 @@ This architecture is well-suited for systems that need to provide insights into 
 
 
 ---
+
 Backlog (describir cada component y por que)
 
 - Analytics Layer
@@ -45,11 +46,14 @@ In Flutter, a service adapter is employed to fetch data from the repository and 
 
 With this design pattern we seek to create a single instance of an object that allows access to data by http requests.For this we use Retrofit with the Lazy extension that allows to deliver the same information of an object from the first time it was created and ensure the same connection for all the classes that require it.
 
-
 - DTO
 
 DTOs (Data Transfer Objects) are classes used to transport data between application layers. These objects are used to encapsulate data and send it from one layer of the application to another, such as from the model to the presentation layer or vice versa. In this case, it is used to send data obtained from the data source to the other layers.
-- DAO [Tony]
+
+- DAO
+
+The DAO architectural pattern is responsible for managing the representation of data access operations within an application. It achieves this by encapsulating the low-level data access details and providing a clean, abstract interface for higher-level components, such as repositories or services, to interact with data sources. DAOs promote separation of concerns, enabling efficient testing, flexible data source switching, and code reusability. They communicate with service adapters by receiving them as dependencies and employing abstractions to ensure data source independence while also handling error scenarios and data transformations as needed.
+
 
 - Repository
 
