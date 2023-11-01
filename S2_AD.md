@@ -10,7 +10,6 @@ This architecture is well-suited for systems that need to provide insights into 
 
 ---
 
-Backlog (describir cada component y por que)
 
 - Analytics Layer
 
