@@ -45,11 +45,10 @@ This layer contains the data sources, such as databases, APIs, and other system 
 With this design pattern we seek to create a single instance of an object that allows access to data by http requests.For this we use Retrofit with the Lazy extension that allows to deliver the same information of an object from the first time it was created and ensure the same connection for all the classes that require it.
 
 
-- DTO [Cristian]
+- DTO
 
-
+DTOs (Data Transfer Objects) are classes used to transport data between application layers. These objects are used to encapsulate data and send it from one layer of the application to another, such as from the model to the presentation layer or vice versa. In this case, it is used to send data obtained from the data source to the other layers.
 - DAO [Tony]
-
 
 - Repository
 
