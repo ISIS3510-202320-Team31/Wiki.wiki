@@ -1,6 +1,6 @@
 # Architectural Design
 
-![Architectural_Design (1)](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/e12dcb59-540c-4892-907b-0e2e43325daf)
+![Architectural Desing](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/e45ed326-9c11-4c5b-ba78-dfd177bee6e7)
 
 
 Source layer: This layer contains the data sources, such as databases, APIs, and other systems. The source layer is responsible for providing access to the data in a way that is independent of the other layers.
