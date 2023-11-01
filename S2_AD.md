@@ -7,21 +7,19 @@
 
 This architecture is well-suited for systems that need to provide insights into large amounts of data. The separation of concerns makes it easier to manage and scale the system, and the flexibility of the architecture allows it to be adapted to a variety of data sources and analytics tools.
 
-
----
-
-
-- Analytics Layer
+## Analytics Layer
 
 The analytics layer in the architectural design diagram is the layer that is responsible for gathering and analyzing data. It is where data is processed in order to extract insights and answer business questions.
 As it is seen, the analytics layer contains two dashboards: Crashlytics Dashboard and Performance Dashboard. These dashboards are used to visualize and analyze data related to software crashes and performance.
 The analytics layer can also be used to perform more advanced analytics. This can be used to identify trends, patterns, and correlations in the data that would not be evident from simple visualization.
 
-
-- Source Layer
-
+## Source Layer
 
 This layer contains the data sources, such as databases, APIs, and other systems required by the app. The source layer is responsible for providing access to the data in a way that is independent of the other layer. The Django Backend service is in charge of business logic and validation before accessing the DB, and also provides processing required by the app. A Relational DB is required for the type of data stored and required by Hive. 
+
+## UI Layer 
+
+The architectural patterns used in the UI Layer are the following:
 
 - Service Adapter 
 
@@ -38,7 +36,6 @@ DTOs (Data Transfer Objects) are classes used to transport data between applicat
 - DAO
 
 The DAO architectural pattern is responsible for managing the representation of data access operations within an application. It achieves this by encapsulating the low-level data access details and providing a clean, abstract interface for higher-level components, such as repositories or services, to interact with data sources. DAOs promote separation of concerns, enabling efficient testing, flexible data source switching, and code reusability. They communicate with service adapters by receiving them as dependencies and employing abstractions to ensure data source independence while also handling error scenarios and data transformations as needed.
-
 
 - Repository
 
