@@ -24,29 +24,32 @@ This architecture is well-suited for systems that need to provide insights into 
 
 
 ---
-Backlog
+Backlog (describir cada component y por que)
 
-- Analytics Layer (describir cada component y por que)
-
-
-- Source Layer
+- Analytics Layer [Daniel]
 
 
-- Service Adapter
+- Source Layer [Tony]
 
 
-- Singleton
+- Service Adapter [Luccas]
 
 
-- DTO
+- Singleton [Cristian]
 
 
-- Repository
+- DTO [Cristian]
 
 
-- Factory
+- DAO [Tony]
 
 
-- MVVM
+- Repository [Laura]
+
+
+- Factory [Laura]
+
+
+- MVVM [Nicolas]
 
 
