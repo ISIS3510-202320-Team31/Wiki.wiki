@@ -6,6 +6,35 @@
 
 
 
+# Eventual Connectivity Scenarios
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID |  New User Registration in a Customer Management System. |
+| Event Description | When a new user registers in the customer management system, a registration request is sent to the server. This request includes information such as name, email address, and password. | 
+| System Response | The system verifies the information provided by the user, and if it is valid, it creates a user entry in the relational database. Then, it sends a registration confirmation to the user. |
+| Possible Anti-patterns | Possible anti-patterns could include duplicate registration of the same user due to concurrency in user creation, which could lead to database integrity issues. Another possible anti-pattern would be inadequate validation of user information, which could allow registrations with incorrect or malicious data. | 
+| Storage and Retrieval Strategy | The storage strategy would involve using a relational database that allows for transaction and concurrency control to ensure data integrity. Retrieval could be based on the use of transactions and record locking to prevent conflicts and maintain consistency. | 
+| Storage Type | In this scenario, a relational database such as MySQL, PostgreSQL, or Microsoft SQL Server would be used, providing ACID (Atomicity, Consistency, Isolation, and Durability) to ensure data integrity and safe recovery in case of failures. | 
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID | Creating a New Event |
+| Event Description | A user creates a new event in the application. | 
+| System Response |  The system confirms the creation of the event and displays a success message to the user. |
+| Possible Anti-patterns | The network connection is unstable, and the event creation request is not sent immediately. | 
+| Storage and Retrieval Strategy | The system stores the event creation request locally on the user's device and sends it to the server when the connection is restored. | 
+| Storage Type | Local storage on the user's device. | 
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID | articipation in an Event |
+| Event Description | A user wishes to join an existing event by clicking on a "Participate" button. | 
+| System Response | The system processes the participation request and updates the list of participants in the event. |
+| Possible Anti-patterns | The confirmation response for participation doesn't arrive immediately due to network issues. | 
+| Storage and Retrieval Strategy | The participation request is locally stored on the user's device and is forwarded to the server when the connection is restored. | 
+| Storage Type | Local storage on the user's device. | 
+
 # Eventual Connectivity Diagram [ya están (L-V)]
 
 
