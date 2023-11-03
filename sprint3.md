@@ -44,6 +44,15 @@
 | Storage and Retrieval Strategy | The strategy would be to save the events in local storage, in order to keep track of the events that were available when there was connection wifi. In case the wifi comes back, the events must be reloaded form the current events, and the local storage must be updated with the actual events. | 
 | Storage Type | In this scenario, the best way is using the own app memory to save the data from this events. | 
 
+| Item | Scenario Description | 
+|---|---|
+| Title/ID |  User wants to create an event, but there is not Wifi connection |
+| Event Description | The user decided to create an event, but in the middle of filling the form the wifi goes off. The user decided to continue and click the button "create event" until the event is created, because at any time the Wifi can go back | 
+| System Response | The system must show that there is not Wifi when it goes off, and when the user clicks to create the event, the app must reply that there is not wifi and when the wifi come back, the event can be created. The information the user has already typed must be saved in the form untill wifi comes back, in order to let the user whene the wifi connection is back if it really wants to create the event with all the information previusly loaded in the form.  |
+| Possible Anti-patterns | The user click the button of submit the event and nothing happens. The user thinks this is a bug and start clicking the button many times because is confused of why the event is not created. Another anti-pattern is that the user change the view, and when he comes back all the information the user has previusly typed is gone. | 
+| Storage and Retrieval Strategy | The strategy would be to save the events in cache, in order to keep track of what the user has typed, so when the wifi comes this information can still be used by the user to create an event | 
+| Storage Type | In this scenario, the best way is using cache instead of local storage. This is a good idea because local storage is only for data that must reamin in the app always, while creating and event is more like temporary data, because this data can be changed by any time by the user, and when the event is created, this data will go to the server instead of being obly in the device.
+
 # Eventual Connectivity Diagram [ya están (L-V)]
 
 
