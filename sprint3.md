@@ -72,6 +72,7 @@
 
 
 # Local Storage Strategies [ya están (L-V)]
+![Storage then network](https://github.com/ISIS3510-202320-Team31/Wiki/assets/62764177/b61fe01d-3f52-4c43-b516-5b9698ff6b72)
 
 
 
