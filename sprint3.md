@@ -35,6 +35,15 @@
 | Storage and Retrieval Strategy | The participation request is locally stored on the user's device and is forwarded to the server when the connection is restored. | 
 | Storage Type | Local storage on the user's device. | 
 
+| Item | Scenario Description | 
+|---|---|
+| Title/ID |  User wants to check for events when there is no Wifi connection |
+| Event Description | The user has previusly being logged in the app, but his wifi connection goes off. Because the user is boring, it decides to check for an event to do while the wifi goes back. | 
+| System Response | The system shows the last events that were available when the wifi was turn on. |
+| Possible Anti-patterns | The user do not sees any message that the events displayed are outdated, so the information the user is seeing can have changed and the user will not be noticed. Another Anti-pattern is that there were not events previusly loaded in the app local storage, so the user sees a view with any event, which makes him think that the app has a bug or is not working. | 
+| Storage and Retrieval Strategy | The strategy would be to save the events in local storage, in order to keep track of the events that were available when there was connection wifi. In case the wifi comes back, the events must be reloaded form the current events, and the local storage must be updated with the actual events. | 
+| Storage Type | In this scenario, the best way is using the own app memory to save the data from this events. | 
+
 # Eventual Connectivity Diagram [ya están (L-V)]
 
 
