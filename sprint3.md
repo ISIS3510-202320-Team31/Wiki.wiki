@@ -22,7 +22,7 @@
 
 # Caching Strategies
 
-!!! Falta por hacer - Cristian(Kotlin)-Nicolás(Flutter)
+!!! Falta por hacer - Cristian(Kotlin)
 - [Caching Strategies](S3+Caching)
 
 # Functionality in the app
