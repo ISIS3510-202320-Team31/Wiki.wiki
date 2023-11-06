@@ -17,6 +17,7 @@
 
 # Local Storage Strategies
 
+- [Local Storage Strategies](S3+Local+Storage)
 
 # Multi-Threading Strategies
 
