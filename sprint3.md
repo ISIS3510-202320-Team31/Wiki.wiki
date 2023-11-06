@@ -12,7 +12,9 @@ This is a type 2 question because this question answers a user question. This an
 - Type 3: How many clicks do the events from the feed receive on an average day?
 This is a type 3 question because it checks the different feature usage, in this case, the events from the feed. This information is valuable for the development team, so they can upgrade or change the smart feature that provides the information for the feed. It also shows if people are getting into events via friends sharing from QR or via scrolling down in the feed because these are the only 2 ways the app allows users to sign up for an event.
 
-[//]: <> (This is also a comment.)
+[//]: <> (Cambiar la 1 y la 4 por las siguientes:)
+[//]: <> (- BQ4: ¿Cuáles son los eventos más visitados?)
+[//]: <> (- BQ2: ¿Cuáles son los eventos que yo he creado?)
 
 # Eventual Connectivity Scenarios
 
