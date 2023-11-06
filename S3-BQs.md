@@ -19,4 +19,4 @@ A BQ type 4 was implemented to complement the BQs from Sprint 2
 This is a type 4 question as it intends to general purposes information, like the trending events and the most requested assets from users. This question can help the business to understand what the focus of users' attention is currently, and this information could be sold by the business to third-party companies to make a profit from it or create new events of that nature.
 
 
-> All this 4 features were implemented on both technologies> Kotlin and Flutter
+> All these 4 features were implemented on both technologies: Kotlin and Flutter
