@@ -22,9 +22,9 @@
 
 - [Caching Strategies](S3+Caching)
 
-# Functionality in the app
+# ECns in the app
 
-- [App Samples](S3+App)
+- [App Samples of ECns](S3+ECns+App)
 
 
 
