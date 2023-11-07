@@ -1,6 +1,5 @@
 # List of Features
 
-!! Falta por hacer - Tony
 - [List of Features](S3+Features)
 
 # Business Questions 
