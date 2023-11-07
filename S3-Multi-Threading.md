@@ -19,8 +19,8 @@
 
 <p align="center">
   <img width="80%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/cbcbf31b-9cb3-40e3-bd78-ebba9ef089bd">
-  <img width="55%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/48172cda-8ea3-4148-98a9-d8732ecaf67e">
-  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/1db83c03-9003-46e8-8ac5-2193419a614b">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/48172cda-8ea3-4148-98a9-d8732ecaf67e">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/1db83c03-9003-46e8-8ac5-2193419a614b">
 </p>
 
 | Strategy | Description |
