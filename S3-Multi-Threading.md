@@ -17,8 +17,9 @@
 ## Flutter
 
 <p align="center">
-  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/e5a5d6b1-5620-4a4b-9553-c45f5c66e0fa">
-  <img width="55%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/8982dd67-f91f-4dea-8904-85407f32ff1f">
+  <img width="50%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/cbcbf31b-9cb3-40e3-bd78-ebba9ef089bd">
+
+  <img width="50%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/8982dd67-f91f-4dea-8904-85407f32ff1f">
 </p>
 
 | Strategy | Description |
