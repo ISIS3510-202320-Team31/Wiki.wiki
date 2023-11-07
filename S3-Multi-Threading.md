@@ -5,6 +5,8 @@
 <p align="center">
   <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/4f0dece6-604c-43b2-a957-ded74780e0a3">
   <img width="55%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/8982dd67-f91f-4dea-8904-85407f32ff1f">
+  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/1db83c03-9003-46e8-8ac5-2193419a614b">
+
 </p>
 
 | Strategy | Description |
