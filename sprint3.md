@@ -16,7 +16,6 @@
 
 # Multi-Threading Strategies
 
-!!! Falta por hacer - Nicolás(Flutter)
 - [Multi-Threading Srategies](S3+Multi-Threading)
 
 # Caching Strategies
@@ -25,7 +24,6 @@
 
 # Functionality in the app
 
-!!! Falta por hacer - Daniel(Kotlin)-Tony(Flutter)
 - [App Samples](S3+App)
 
 
