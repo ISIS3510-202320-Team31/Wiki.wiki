@@ -1,13 +1,13 @@
 # Eventual Connectivity Scenarios in the App
 
-## 1. Manage the Internet Connection (all the app)
+## 1. Manage Internet Connectivity (across the app)
 
 <p align="center">
   <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/6ba994fc-1967-4d1e-b618-67cab867d62f">
   <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/8de969c9-1568-4e24-83a5-faadb349cafc">
 </p>
 
-## 2.Local Storage (Feed and MyEvents)
+## 2. Local Storage (Feed and MyEvents)
 
 ### 2.1 Feed
 
