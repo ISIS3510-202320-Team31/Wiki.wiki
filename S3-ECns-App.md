@@ -48,12 +48,16 @@
 
 <p align="center">
   <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/e22ae745-d04c-407a-b7ee-120ed16f334f">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/84e21a3e-37bd-4f00-8fc9-0de20040a5de">
 </p>
+
+
 
 ### 3.2 LogIn
 
 <p align="center">
   <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/cac91ea9-39db-4c89-97ce-977b9245a595">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/f8e9be1f-c44d-416a-b50a-ed33df47d4bc">
 </p>
 
 ### 3.3 Event Create
