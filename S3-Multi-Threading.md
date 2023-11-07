@@ -18,9 +18,9 @@
 ## Flutter
 
 <p align="center">
-  <img width="73%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/cbcbf31b-9cb3-40e3-bd78-ebba9ef089bd">
-  <img width="50%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/a33252d4-742c-48b5-8640-5f855cc8f505">
-  <img width="75%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/48172cda-8ea3-4148-98a9-d8732ecaf67e">
+  <img width="72%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/cbcbf31b-9cb3-40e3-bd78-ebba9ef089bd">
+  <img width="72%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/a33252d4-742c-48b5-8640-5f855cc8f505">
+  <img width="72%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/48172cda-8ea3-4148-98a9-d8732ecaf67e">
 
 </p>
 
