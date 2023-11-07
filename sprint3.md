@@ -26,5 +26,8 @@
 
 - [App Samples of ECns](S3+ECns+App)
 
+# Ethics Component Video
+
+- [Video](https://youtu.be/uSorQ9H2ObQ)
 
 
