@@ -28,6 +28,9 @@
 
 ### SignUp
 
+<p align="center">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/e22ae745-d04c-407a-b7ee-120ed16f334f">
+</p>
 
 ### LogIn
 
@@ -43,9 +46,7 @@
 
 ### Profile
 
-<p align="center">
-  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/e22ae745-d04c-407a-b7ee-120ed16f334f">
-</p>
+
 
 
 
