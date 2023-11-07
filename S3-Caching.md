@@ -2,7 +2,29 @@
 
 ## Kotlin
 
+The FormProgressCache class provided in your code is a custom implementation of a cache that stores a limited number of forms in memory. It uses a LinkedHashMap data structure to keep track of the forms.
 
+<p align="center">
+  <img width="60%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/0f2be47e-dd36-4a8b-9eab-5b8e585859ae">
+</p>
+
+* maxSize: This parameter defines the maximum number of forms the cache can hold. When a new form is added and the maximum capacity is reached, the cache will evict the oldest form to make space for the new one.
+
+* cache: It is a LinkedHashMap that is initialized with a maximum size and a load factor of 0.75. The accessOrder option is set to true, indicating that access order will be used to order the elements in the cache.
+
+* get(key): Retrieves the value associated with the provided key. It uses a synchronized block to ensure thread-safe access to the cache in a multithreaded environment.
+
+* put(key, value): Adds a key-value pair to the cache. It also uses a synchronized block to ensure thread safety.
+
+* remove(key): Removes the entry associated with the provided key in the cache.
+
+<p align="center">
+  <img width="50%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/19dd3f63-5457-4f85-988a-481a198a052a">
+</p>
+
+The EventCreationFragment code snippet makes use of this cache to temporarily store form data when the fragment is paused or resumed. Upon pausing the fragment, the form data is stored in the cache, and upon resuming the fragment, the form data is retrieved from the cache and used to restore the form's state. This is useful for preserving form data in case the application unexpectedly closes or if the user navigates back and forth between fragments. 
+
+The FormProgressCache class implements a simple and effective caching strategy for storing and managing forms in the application's memory. It employs a "last-used, first-out" approach to maintain a limited number of forms in the cache.
 
 ## Flutter
 
