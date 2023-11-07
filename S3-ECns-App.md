@@ -46,7 +46,7 @@
 
 ### Profile
 
-
-
-
+<p align="center">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/deb45938-3fc1-4d59-b61f-bdc69b119632">
+</p>
 
