@@ -26,7 +26,8 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 
 
 
-## a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
+## a. List all the features that you will deliver in this sprint 
+### (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 
 1.
 2.
