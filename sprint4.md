@@ -1,6 +1,8 @@
 # 1. Propose and justify the Value proposition
+### Value proposition:
+-Hive is the ultimate mobile app for the Uniandes community, seamlessly connecting students through engaging events and community initiatives.
 
-- Text
+### Justification:
 
 # 2. Design, implement and justify micro-optimizations strategies
 
