@@ -26,15 +26,14 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 
 
 
-## a. List all the features that you will deliver in this sprint 
-### (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
+## a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
 
-1.
-2.
-3.
-4.
-5.
-6.
+### Sprint 2:
+#### aaaaaaaaa
+
+### Sprint 3:
+
+### Sprint 4:
 
 ## b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
 
