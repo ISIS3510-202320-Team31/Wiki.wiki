@@ -34,11 +34,12 @@ correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 
 ## b. Specify what are your BQs for this sprint (You should differentiate which
 BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
-#Sprint 2:
 
-#Sprint 3:
+# Sprint 2:
 
-#Sprint 4:
+# Sprint 3:
+
+# Sprint 4:
 
 ## c. Specify what is your eventual connectivity strategy(ies).
 
