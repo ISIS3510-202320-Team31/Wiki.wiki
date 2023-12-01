@@ -20,7 +20,9 @@
 
 # 6. List all the functionalities and design details implemented for Sprint 4.
 
-###a. List all the features that you will deliver in this sprint (including those that
+
+
+## a. List all the features that you will deliver in this sprint (including those that
 you already had in Sprint 2, You should differentiate which functionalities
 correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 1.
@@ -29,14 +31,20 @@ correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 4.
 5.
 6.
-### b. Specify what are your BQs for this sprint (You should differentiate which
+
+## b. Specify what are your BQs for this sprint (You should differentiate which
 BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
-Text
-### c. Specify what is your eventual connectivity strategy(ies).
+#Sprint 2:
 
-### d. Specify what is your local storage strategy(ies).
+#Sprint 3:
 
-### e. Specify what is your multi-threading strategy(ies).
+#Sprint 4:
+
+## c. Specify what is your eventual connectivity strategy(ies).
+
+## d. Specify what is your local storage strategy(ies).
+
+## e. Specify what is your multi-threading strategy(ies).
 
 ## f. Specify what is your caching strategy(ies).
 
