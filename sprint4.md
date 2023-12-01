@@ -29,15 +29,15 @@ correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 4.
 5.
 6.
-###b. Specify what are your BQs for this sprint (You should differentiate which
+### b. Specify what are your BQs for this sprint (You should differentiate which
 BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
 Text
-###c. Specify what is your eventual connectivity strategy(ies).
+### c. Specify what is your eventual connectivity strategy(ies).
 
-###d. Specify what is your local storage strategy(ies).
+### d. Specify what is your local storage strategy(ies).
 
-###e. Specify what is your multi-threading strategy(ies).
+### e. Specify what is your multi-threading strategy(ies).
 
-###f. Specify what is your caching strategy(ies).
+## f. Specify what is your caching strategy(ies).
 
 
