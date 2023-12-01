@@ -32,8 +32,7 @@ correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 5.
 6.
 
-## b. Specify what are your BQs for this sprint (You should differentiate which
-BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
+## b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
 
 ### Sprint 2:
 
