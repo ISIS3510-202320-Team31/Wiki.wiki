@@ -3,6 +3,8 @@
 -Hive is the ultimate mobile app for the Uniandes community, seamlessly connecting students through engaging events and community initiatives.
 
 ### Justification:
+Hive is a hand-crafted app for the Uniandes community, which has all the features expected on a events app, and even more interesting features. For example, the user can create a event specifying the date, the duration, the location, and more. For the perspective of a user, the app provides a lot off functionalities, like showing the number of people joined in an event, the users that has created more events, statistics like how many time has I used the app, and other features.
+
 
 # 2. Design, implement and justify micro-optimizations strategies
 
