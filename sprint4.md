@@ -70,19 +70,27 @@ With this we can give the user an easy way to access the registered events to se
 #### Sprint 3:
 1. SignUp
 > Allow the registration of a user
+
 > Previews the username of the user after signing up
 2. LogIn
 > Log in the user, with the credentials of the sign-up
 3. Feed
 > Feed of events created by all users
+
 > Smart feature: Events based on your most liked events
+
 > CAS Feature: Notification based on your location about the recent available events
+
 > QR Feature: Allows the user to scan a QR of an event
 4. Event Detail
 > See the detailed attributes of an event
+
 > Join an event
+
 > Give up an event
+
 > See how many people have joined the event
+
 > QR Feature: Allows the user to show the QR of a created event for other users to join it
 5. Event Create
 > Create a new event
