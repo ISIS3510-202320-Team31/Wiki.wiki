@@ -96,12 +96,17 @@ With this we can give the user an easy way to access the registered events to se
 > Create a new event
 6. List of your Events
 > See the list of your available events in the future
+
 > See the history of the events you have attended
+
 > See the list of the events you have created
 7. Profile
 > See your profile information
+
 > Sign out from the app
+
 > See the amount of time you have spent in the app
+
 > See the number of events that you have joined in total
 
 #### Sprint 4:
