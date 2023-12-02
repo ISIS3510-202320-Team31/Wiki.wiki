@@ -13,8 +13,6 @@ This is a type 2 question because it answers a user request. This BQ adds a valu
 
 # Type 4
 
-A BQ type 4 was implemented to complement the BQs from Sprint 2
-
 ### 4. Which are the most visited events?
 This is a type 4 question as it intends to general purposes information, like the trending events and the most requested assets from users. This question can help the business to understand what the focus of users' attention is currently, and this information could be sold by the business to third-party companies to make a profit from it or create new events of that nature.
 
