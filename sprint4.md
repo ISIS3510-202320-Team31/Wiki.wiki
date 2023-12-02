@@ -118,10 +118,10 @@ With this we can give the user an easy way to access the registered events to se
 ##### Type 1
 
 1. How many times in a month do users encounter crashes or technical glitches while using the application?
->This is a type 1 question because it gathers information related to the app's performance and reliability in a day to day use by users, it gives telemetry regarding the correct operation of the app
+> This is a type 1 question because it gathers information related to the app's performance and reliability in a day to day use by users, it gives telemetry regarding the correct operation of the app
 
 2. What is the average loading time of our app based on a monthly average?
->This question is directly related to monitoring the application's resources and its performance, which is one of the key aspects of application telemetry. Furthermore, the answer to this question would assist the development team in identifying potential performance and stability issues in the application.
+> This question is directly related to monitoring the application's resources and its performance, which is one of the key aspects of application telemetry. Furthermore, the answer to this question would assist the development team in identifying potential performance and stability issues in the application.
 
 ##### Type 2
 
@@ -166,13 +166,14 @@ With this we can give the user an easy way to access the registered events to se
 > Cache, falling back to network: this is the least used strategy, because it is only implemented in the Stadistics and in the TopCreators views. This strategy is based on first get the data from cache/local storage and if it miss, get the data from the server, which is really usefull in this views because it allows to get from local the necesary information for the graphs presented on this views.
 
 ### d. Specify what is your local storage strategy(ies).
-> Our eventual
+> Our strategy was saving the events information in local storage using _________ in Flutter and ____________ in kotlin.
+
 
 ### e. Specify what is your multi-threading strategy(ies).
-> Our eventual
+
 
 ### f. Specify what is your caching strategy(ies).
-> Our eventual
+
 
 # 7. Etics video
 
