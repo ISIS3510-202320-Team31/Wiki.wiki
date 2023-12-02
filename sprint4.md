@@ -8,31 +8,31 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 
 # 2. Design, implement and justify micro-optimizations strategies
 
-###Flutter video Pre-optimization:
+### Flutter video Pre-optimization:
 
-###Flutter video Post-optimization:
+### Flutter video Post-optimization:
 
-###Kotlin video Pre-optimization:
+### Kotlin video Pre-optimization:
 
-###Kotlin video Post-optimization:
+### Kotlin video Post-optimization:
 
 # 3. Implement 6 new features (videos)
 
-###Flutter:
+### Flutter:
 
-###Kotlin:
+### Kotlin:
 
 # 4. Implement 6 new views (photos)
 
-###Flutter:
+### Flutter:
 
-###Kotlin:
+### Kotlin:
 
 # 5. Implement 6 new business questions
 
-###Flutter:
+### Flutter:
 
-###Kotlin:
+### Kotlin:
 
 # 6. List all the functionalities and design details implemented for Sprint 4.
 
