@@ -42,6 +42,7 @@
 
 #### Sprint 2:
 1. Sensor feature
+
 QR Lector for event's detail
 > The purpose of this feature is to give users the possibility to share an event quickly. For this, we use QR codes that automatically open the view of a specific event. This can be done by means of the device's camera.
 > This functionality can be seen in the QR icon to the left of the logo and in the main part of the application (To read QR codes). In order to share an event, a code is generated when accessing the event details. This allows linking the QR with the event.
