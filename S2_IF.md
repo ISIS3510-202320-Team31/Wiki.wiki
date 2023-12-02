@@ -64,12 +64,8 @@ In this feature we do a simple implementation of a login with a username and pas
 Note that no information related to the application will be shown to a user who is not logged in.
 
 ## 6. External services - features
-### 6.1 User registration
-<p align="center">
-  <img width="15%" src="">
-</p>
 
-### 6.2 User profile
+### 6.1 User profile
 <p align="center">
   <img width="15%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/7458ef3e-9b1f-4195-b16f-b93d8ae103fb">
 </p>
