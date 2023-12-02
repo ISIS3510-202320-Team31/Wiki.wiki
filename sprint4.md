@@ -38,7 +38,7 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 
 
 
-## a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
+### a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
 
 ### Sprint 2:
 1)
@@ -55,29 +55,29 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 2)
 3)
 
-## b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
+### b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
 
-### Sprint 2:
+#### Sprint 2:
 1)
 2)
 3)
 
-### Sprint 3:
+#### Sprint 3:
 1)
 2)
 3)
 
-### Sprint 4:
+#### Sprint 4:
 1)
 2)
 3)
 
-## c. Specify what is your eventual connectivity strategy(ies).
+### c. Specify what is your eventual connectivity strategy(ies).
 
-## d. Specify what is your local storage strategy(ies).
+### d. Specify what is your local storage strategy(ies).
 
-## e. Specify what is your multi-threading strategy(ies).
+### e. Specify what is your multi-threading strategy(ies).
 
-## f. Specify what is your caching strategy(ies).
+### f. Specify what is your caching strategy(ies).
 
 
