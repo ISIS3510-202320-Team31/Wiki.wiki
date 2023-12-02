@@ -166,4 +166,6 @@ With this we can give the user an easy way to access the registered events to se
 
 ### f. Specify what is your caching strategy(ies).
 
+# 7. Etics video
+
 
