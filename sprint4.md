@@ -170,9 +170,10 @@ With this we can give the user an easy way to access the registered events to se
 
 
 ### e. Specify what is your multi-threading strategy(ies).
-
+> Our multhi-threading was _________
 
 ### f. Specify what is your caching strategy(ies).
+> Our caching strategy was _________
 
 
 # 7. Etics video
