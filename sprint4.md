@@ -159,12 +159,20 @@ With this we can give the user an easy way to access the registered events to se
 
 
 ### c. Specify what is your eventual connectivity strategy(ies).
+> Our eventual connectivity strategies are the followings:
+
+> Cache the network: this is our most used strategy. It is implemented in the Feed, Profile and Calendar views in order to show the cached data first (for not making the user wait) and then be updating the data in cache and UI when the data from network arrives.
+
+> Cache, falling back to network: this is the least used strategy, because it is only implemented in the Stadistics and in the TopCreators views. This strategy is based on first get the data from cache/local storage and if it miss, get the data from the server, which is really usefull in this views because it allows to get from local the necesary information for the graphs presented on this views.
 
 ### d. Specify what is your local storage strategy(ies).
+> Our eventual
 
 ### e. Specify what is your multi-threading strategy(ies).
+> Our eventual
 
 ### f. Specify what is your caching strategy(ies).
+> Our eventual
 
 # 7. Etics video
 
