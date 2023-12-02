@@ -41,34 +41,28 @@
 ### a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
 
 #### Sprint 2:
-1. Sensor feature
-
-QR Lector for event's detail
+1. Sensor feature - QR Lector for event's detail
 > The purpose of this feature is to give users the possibility to share an event quickly. For this, we use QR codes that automatically open the view of a specific event. This can be done by means of the device's camera.
 > This functionality can be seen in the QR icon to the left of the logo and in the main part of the application (To read QR codes). In order to share an event, a code is generated when accessing the event details. This allows linking the QR with the event.
 
-2. Type 2 question - feature
-2.1 User history
+2. Type 2 question (feature) - User history
 The type 2 question that we answer with this feature is: What are the last events I attended in the last month?
 
 > To answer this question, we show all past events that the user joined, sorted by date from the most recent to the oldest. In addition, we show the event detail to see the event information. However, the functionality of the "join" or "leave" button is removed since these are events that have already happened.
 
-3. Context Aware - feature
-Notification when the user is close to the University
+3. Context Aware (feature) - Notification when the user is close to the University
 > For this feature, Hive app sends notifications when the user's device, with their explicit consent, enters a predefined geographical area around Uniandes, utilizing location services and geofencing technology. This feature tracks the user's proximity to Uniandes and triggers notifications accordingly, requiring responsible data handling, privacy protection, and battery optimization to ensure an accurate, user-friendly, and ethically sound experience. It is context-aware due to the fact that takes into account the surroundings and the user's location
 
 4. Smart feature
 > The smart feature is represented in the feed of the application; the displayed Events in the feed are based on the user's most inscribed events tags. It's developed based on the "most liked" tags of the user and returned by an endpoint of the backend, it corresponds to the "Home" page of the app.
 
-5. User authentication - feature
-Login
+5. User authentication - Login
 > In this feature, we do a simple implementation of a login with a username and password to know which user is entering the application. Here we do checks for both empty and nonexistent user or incorrect information as you can see in the images. On the other hand, it allows an unregistered user to go to the account creation section.
 
-6. External services - features
-6.1 User profile
+6. External services - User profile
 > In the profile view, we make requests to the backend of the application to access the user's information and display it. We obtain the user detail and show information related to the account with which the session started (name and email). On the other hand, we show the user's participation by means of the number of total events in which the user has participated.
 
-6.2 User activities
+7. External services -User activities
 > In the activity view, closely related to the user's history, it allows to see the active events to which the user has subscribed sorted by date from the most recent event to the most distant event.
 In this feature we use 2 services from the application backend. Get active events of a user sorted by date and get the detail of an event. 
 With this we can give the user an easy way to access the registered events to see their information, share it or simply decide not to participate in the previously registered event.
