@@ -41,6 +41,23 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 ### a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
 
 ### Sprint 2:
+1)
+2)
+3)
+
+### Sprint 3:
+1)
+2)
+3)
+
+### Sprint 4:
+1)
+2)
+3)
+
+### b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
+
+### Sprint 2:
 #### Type 1
 How many times in a month do users encounter crashes or technical glitches while using the application?
 > This is a type 1 question because it gathers information related to the app's performance and reliability in a day to day use by users, it gives telemetry regarding the correct operation of the app
@@ -73,23 +90,6 @@ How many events have I attended?
 
 What are the events that I have created?
 > This is a type 2 question because it answers a user request. This BQ adds a valuable feature for the users, as they are now able to see in a certain place in the app, which are their own events, so they can see the activity they have had, even though the number of events that are in the feed, which could be a lot; also, the user is able to visualize how many attendants do their events have.
-
-### Sprint 4:
-1)
-2)
-3)
-
-### b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
-
-#### Sprint 2:
-1)
-2)
-3)
-
-#### Sprint 3:
-1)
-2)
-3)
 
 #### Sprint 4:
 1)
