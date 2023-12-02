@@ -41,9 +41,27 @@ Hive is a hand-crafted app for the Uniandes community, which has all the feature
 ### a. List all the features that you will deliver in this sprint (include from sprint 2, 3, 4)
 
 ### Sprint 2:
-1)
-2)
-3)
+1. Sensor feature
+   1.1 QR Lector for event's detail
+
+2. Type 2 question - feature
+   2.1 User history
+
+   2.2 Number of participants of an event
+
+3. Context Aware - feature
+   3.1 Notification when the user is close to the University
+
+4. Smart feature
+   4.1 Event recomendition (using Machine Learning)
+
+5. User authentication - feature
+   5.1 Login
+
+6. External services - features
+   6.1 User profile
+
+   6.2 User activities
 
 ### Sprint 3:
 1)
