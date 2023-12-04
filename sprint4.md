@@ -227,9 +227,16 @@ With this we can give the user an easy way to access the registered events to se
 > This is a type 4 question as it intends to general purposes information, like the trending events and the most requested assets from users. This question can help the business to understand what the focus of users' attention is currently, and this information could be sold by the business to third-party companies to make a profit from it or create new events of that nature.
 
 #### Sprint 4:
-- TO-DO
-- TO-DO
-- TO-DO
+##### Type 2
+
+1. What are the top creators of the app?
+> This is a type 2 question because this question is made by the user for the user. This shows the user what are those creators that have the highest average of participants per event and have created more than 3 events. This can show the user what are those creators that might create a good and well-attended events.
+
+2. How many events of every category I have attended?
+> This is a type 2 question because this question answers a user question. This answer adds value to the user by helping them to show the percentage of events that the user has attended grouped by category. It takes into account all the events the user has attended and shows all the information required.
+
+3. What are the people that I share events with the most?
+> This is a type 2 question because it answers a user request. This BQ adds a valuable feature for the users, as they are now able to see who are those people that they share events with. It takes into account all users that the user has been in events with. 
 
 
 ### c. Specify what is your eventual connectivity strategy(ies).
