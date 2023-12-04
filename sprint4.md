@@ -347,5 +347,6 @@ In the resume event (onResume), the form information is retrieved from the cache
 
 
 # 7. Etics video
+* https://youtu.be/I6bTuptA_uc
 
 
