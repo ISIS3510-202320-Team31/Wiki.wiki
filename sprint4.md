@@ -220,7 +220,9 @@ ECn 3
 | Storage Type | Room Database for local data storage. | 
 
 ### d. Specify what is your local storage strategy(ies).
-> Our strategy was saving the events information in local storage using _________ in Flutter and ____________ in kotlin.
+> Our strategy was saving the events information in local storage using _________ in Flutter , and Room and Encrypted SharedPreferences in kotlin.
+
+> In **kotlin** Room is excellent for managing structured and complex data, such as lists of events, personal information, or any other type of data that needs to be stored in a structured manner in a local database. You can define entities and use SQL queries to perform operations on the database. For this reason, we use it to handle most structures that need to be saved to manage eventual connectivity, such as feed events, activities, history, or created events. On the other hand, SharedPreferences is useful for storing simple data and application configuration, such as the user ID or user settings like usage time or information status. We specifically encrypt this data since it is sensitive information (Encrypted SharedPreferences).
 
 
 ### e. Specify what is your multi-threading strategy(ies).
