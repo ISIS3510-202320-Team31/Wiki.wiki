@@ -103,6 +103,26 @@ We can find the 3 features implemented by the team in Kotlin:
 
 ### Kotlin:
 
+##### Type 2
+
+1. What are the top creators of the app?
+> This is a type 2 question because this question is made by the user for the user. This shows the user what are those creators that have the highest average of participants per event and have created more than 3 events. This can show the user what are those creators that might create a good and well-attended events.
+
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/b700d16a-2d0e-4483-ba62-0aa0ff0de841)
+
+
+2. How many events of every category I have attended?
+> This is a type 2 question because this question answers a user question. This answer adds value to the user by helping them to show the percentage of events that the user has attended grouped by category. It takes into account all the events the user has attended and shows all the information required.
+
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/54ddf887-bce3-479a-afd3-af1a4de27ce8)
+
+
+3. What are the people that I share events with the most?
+> This is a type 2 question because it answers a user request. This BQ adds a valuable feature for the users, as they are now able to see who are those people that they share events with. It takes into account all users that the user has been in events with. 
+
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/93e67e79-4c4e-4cb6-99fe-191bd434d1ec)
+
+
 # 6. List all the functionalities and design details implemented for Sprint 4.
 
 
