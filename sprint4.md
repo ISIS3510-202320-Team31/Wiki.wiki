@@ -333,7 +333,17 @@ There were 3 strategies that were implemented in Kotlin and used for multithread
 
 
 ### f. Specify what is your caching strategy(ies).
-> Our caching strategy was _________
+
+> ## Kotlin
+
+The FormProgressCache class is used to manage and preserve the progress of forms in different states of the application lifecycle, such as pauses and resumptions. This class is responsible for storing and retrieving objects of the FormData type, which encapsulate the information entered by the user in any form within the application.
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69610928/ea395ad2-f9b5-44dd-8603-6ba03d867cdb)
+
+During the execution of the current form fragment, a check is performed each time it is paused (onPause) to determine if the form has been successfully completed using the resourceHasSucceeded function. If successful, the corresponding entry for the form is removed from the cache using formProgressCache.remove("formData"). If not completed, the form data is collected into a FormData object and stored in the cache using formProgressCache.put("formData", formData).
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69610928/79f63ee9-09ba-4047-bc53-7414816aa93e)
+
+In the resume event (onResume), the form information is retrieved from the cache using formProgressCache.get("formData"). The form fields in the user interface are then populated with the retrieved data, allowing the user to continue completing the fields from where they left off.
+![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/69610928/63260429-4741-46ba-b4af-7151d8d12562)
 
 
 # 7. Etics video
