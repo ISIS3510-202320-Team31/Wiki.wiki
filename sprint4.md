@@ -12,9 +12,64 @@
 
 ### Flutter video Post-optimization:
 
-### Kotlin video Pre-optimization:
+### Kotlin pre and post optimization:
 
-### Kotlin video Post-optimization:
+1. The first micro-optimization strategy is to remove all unused imports in the application files with the purpose of not loading libraries or packages that will not be used later. Although the application already consumes a significant amount of memory, we can observe a minimal change when removing these imports, reducing the consumption from a little over 128MB to slightly less.
+
+<p align="center">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/9977d7ad-3262-45ab-b434-454b1772dc07">
+</p>
+
+<p align="center">
+  <p align="center"> PRE and POST:</p>
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/a94c61a5-8848-471f-9f89-c174aa6c2b75">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/464a3da5-b1f3-4e3c-99a3-265c58ee10b1">
+</p>
+
+2. Another strategy is to eliminate unused global variables. Similar to the previous one, the idea is to avoid generating more objects that will ultimately not be used, thus reducing memory consumption. Using the profiler, we can observe a constant expenditure greater than 128MB before making the changes. After making these changes, there is a lower and more prolonged initial memory consumption, albeit minor.
+
+<p align="center">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/119ae563-9b16-4cdb-b165-ef6af3d90b84">
+</p>
+
+<p align="center">
+  <p align="center"> PRE and POST:</p>
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/1224bf92-20f9-4d2b-9497-028086872793">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/7a98c455-9b05-4085-a8d6-73134f178ace">
+</p>
+
+3. On the other hand, we modified the adapters by implementing weak references in them to reduce memory costs when refreshing the view while filtering events for each category. Before the implementation, every time we filtered by a category, there was a growing trend in consumption towards 200MB. However, upon implementation, we can eliminate that growing trend and see that the view is being recycled between the categories of the filter.
+
+<p align="center">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/282cc9f0-d7d8-4f6d-8fe6-8dad2e565d3b">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/cbe67382-7f21-4a3f-9891-404179b23ae8">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/3ba98314-19e4-4d5f-937c-902eb3b1c934">
+</p>
+
+<p align="center">
+  <p align="center"> PRE: </p>
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/2b59401e-d86e-487b-88cf-bfe1cdfdfbea">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/6670e31a-40e2-4961-84b2-a70158744c21">
+</p>
+
+<p align="center">
+  <p align="center"> POST: </p>
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c4ed5a1d-d06b-4f39-a95c-f5bc71b297b5">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/085d5a57-fb6f-44cd-979a-6129b64e4b78">
+</p>
+
+4. Finally, one of the most important optimizations was related to the bee feature. Previously, we used an excessively heavy image for the bee, which was then resized, causing us to render a heavy object each time on the profile view. To optimize it, we changed the image resolution to reduce its weight and avoid generating complex rendering. With this implementation, we can see an almost 10 times improvement in the memory space occupied by the bee image.
+
+<p align="center">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/a9742c6f-9773-41a7-86da-a1737a9ac802">
+</p>
+
+<p align="center">
+  <p align="center"> PRE and POST:</p>
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/8a657103-a599-4914-bad4-e66377789aea">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/b94711c2-5274-4f63-a940-2c596bc90735">
+</p>
+
 
 # 3. Implement 6 new features (videos)
 
