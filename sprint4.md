@@ -21,9 +21,19 @@
 ### Flutter:
 
 ### Kotlin:
-![filtrar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c32d93bb-e17f-40d8-b6e5-b746adcceb6d)
-![abeja_feature](https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/86bec357-ac54-4afd-8ae0-45db92d5536b)
-![editar](https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/96de5902-6aaa-4ea4-9e75-d46ec587d532)
+
+We can find the 3 features implemented by the team in Kotlin:
+
+1. Filter events by category: In the first video we find the option on the home page to filter the events shown by the category to which they belong (Acedemico, sports, etc).
+2. Bee: This feature, although simple, is an implementation of multithreading with a graphical rendering update.
+3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
+
+<p align="center">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c32d93bb-e17f-40d8-b6e5-b746adcceb6d">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/86bec357-ac54-4afd-8ae0-45db92d5536b">
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/96de5902-6aaa-4ea4-9e75-d46ec587d532">
+</p>
+
 
 
 # 4. Implement 6 new views (photos)
