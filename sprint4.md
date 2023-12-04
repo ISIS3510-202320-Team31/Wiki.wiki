@@ -24,7 +24,7 @@
 
 We can find the 3 features implemented by the team in Kotlin:
 
-1. Filter events by category: In the first video we find the option on the home page to filter the events shown by the category to which they belong (Acedemico, sports, etc).
+1. Filter events by category: In the first video we find the option on the home page to filter the events shown by the category to which they belong (Academico, sports, etc).
 2. Bee: This feature, although simple, is an implementation of multithreading with a graphical rendering update.
 3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
 
