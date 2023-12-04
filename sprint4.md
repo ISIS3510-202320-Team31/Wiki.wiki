@@ -109,9 +109,14 @@ With this we can give the user an easy way to access the registered events to se
 > See the number of events that you have joined in total
 
 #### Sprint 4:
-- TO-DO
-- TO-DO
-- TO-DO
+1. Stadistics
+> The statistics view provides the user with a detailed insight into their participation in various event categories and highlights the social relationships associated with their activities. The first section, "Events by category," features a pie chart illustrating the distribution of events across categories such as sports, academic, cultural, entertainment, and others. This chart visually represents the user's preferences regarding event participation. The second section, "People who attend events with me the most," unveils social connections by displaying a list of individuals with whom the user has attended the most events. This information offers a deeper understanding of social relationships and emphasizes the most active friendships or connections in terms of shared event experiences. Overall, the view aims to provide the user with a clear and structured overview of their experiences and relationships in the realm of events.
+
+2. Edit Event
+> The event editing view is an interface designed for users to make modifications to the information of a previously created event. This view is structured into two main sections. In the "Basic Information" section, essential elements of the event such as title, date, time, location, and category are presented. The second section, named "Additional Details," provides space for more specific information, including an event description, duration, guest list, and relevant links. To make edits, the user simply clicks on the field they want to modify and enters the new information. Additionally, navigation through available options is facilitated using directional arrows. Once all desired edits have been made, the user must confirm the changes by clicking the "Edit" button, ensuring that the updated information is effectively saved.
+
+3. Top Creators
+> The view of the top creators aims to provide the user with a prominent list of global creators who have organized more than 3 events and have achieved a noteworthy participation percentage. This perspective focuses on highlighting those creators who have demonstrated consistency in event organization, indicating a continuous commitment to the platform. Additionally, success in terms of participation is emphasized, suggesting not only the frequency of their activities but also the ability to attract and retain active participant attention. By presenting this view, users are offered an efficient way to identify and connect with the most influential and successful creators on the platform, thereby fostering an enriching experience for all involved.
 
 ### b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to each sprint)
 
@@ -164,6 +169,41 @@ With this we can give the user an easy way to access the registered events to se
 > Cache the network: this is our most used strategy. It is implemented in the Feed, Profile and Calendar views in order to show the cached data first (for not making the user wait) and then be updating the data in cache and UI when the data from network arrives.
 
 > Cache, falling back to network: this is the least used strategy, because it is only implemented in the Stadistics and in the TopCreators views. This strategy is based on first get the data from cache/local storage and if it miss, get the data from the server, which is really usefull in this views because it allows to get from local the necesary information for the graphs presented on this views.
+
+Eventual Connectivity Scenarios
+
+ECn 1
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID |  Edit Event |
+| Event Description | In this scenario, the user can modify fields deemed necessary within an event. Once the desired changes have been made, the user must click the "Edit" button to apply the modifications. | 
+| System Response | Upon clicking the "Edit" button, the system will generate a confirmation message, notifying the user that the changes have been successfully applied to the event. |
+| Possible Anti-patterns | In the event of no available connection and a failure in attempting to send the edit, it is considered an anti-pattern. To address this scenario, preventive and descriptive measures will be implemented. | 
+| Storage and Retrieval Strategy | When the connection is unavailable, the submission button will be deactivated, and a message indicating the lack of connection will be displayed. This strategy aims to prevent failed submissions and provides clear information to the user about the situation. | 
+| Storage Type | In this context, no local storage type is implemented, as event editing cannot be carried out without a connection. However, a clear notification about the lack of connection is provided to inform the user and prevent undesired actions. | 
+
+ECn 2
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID | Statistics. |
+| Event Description | The user accesses the application to view statistics on events by category and the top individuals who have attended events with them. | 
+| System Response | The application checks connectivity. If there is a connection, it retrieves real-time data. If there is no connection, it retrieves locally stored data in Room. |
+| Possible Anti-patterns | The application does not inform whether it is retrieving real-time data or data from local storage. The user interface does not distinguish between real-time and locally stored data, confusing. | 
+| Storage and Retrieval Strategy | It uses Room to locally store relevant data, such as events by category and user participation. The application prioritizes the retrieval of real-time data, but if there is no connection, it resorts to locally stored data. | 
+| Storage Type | Room Database for local data storage. | 
+
+ECn 3
+
+| Item | Scenario Description | 
+|---|---|
+| Title/ID | Top Creators. |
+| Event Description | The user accesses the application to view the top creators of events who have organized more than 3 events and have had many participants. | 
+| System Response | The application checks connectivity. If there is a connection, it retrieves real-time data. If there is no connection, it retrieves locally stored data in Room. |
+| Possible Anti-patterns | The application takes a long time to switch from real-time data to locally stored data, causing frustration for the user. Locally retrieved data is not updated, leading to obsolete information. | 
+| Storage and Retrieval Strategy | It uses Room to locally store data about event creators, the number of events created, and participants. The application attempts to retrieve real-time data, but if the connection fails, it shows locally stored data with a last update indicator. | 
+| Storage Type | Room Database for local data storage. | 
 
 ### d. Specify what is your local storage strategy(ies).
 > Our strategy was saving the events information in local storage using _________ in Flutter and ____________ in kotlin.
