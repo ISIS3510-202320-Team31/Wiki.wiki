@@ -15,9 +15,10 @@
 <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2671e964-e74d-45dc-8d5d-b4d3be1d393b">
 
 2. The second aproach was to check the Memory use in the FlutterDevTools profiler. It was observed that our event filtering feature consistently exhibited memory leaks. Consequently, we undertook a code revision, shifting from the initial approach of concurrently maintaining events from five distinct categories. Instead, we implemented a more streamlined method wherein we retrieve event data only when necessary. Specifically, upon a user's selection of a filter type, we access stored events and present only those pertinent to the user's preference. This adjustment resulted in a substantial reduction in the frequency of Garbage Collector invocations, constituting a really good optimization.
-<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/3707cb6b-f58b-4ed5-bbe1-5c800f592e02">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2671e964-e74d-45dc-8d5d-b4d3be1d393b">
+<img width="80%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/e7244298-7191-4af3-ad3e-4041681e57e7">
+> This image captures a moment when the user opted to filter content based on categories. In this particular image, the user engaged in three distinct category filters within the Feed interface. (Before the micro-optimization)
+<img width="80%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2671e964-e74d-45dc-8d5d-b4d3be1d393b">
+> This image captures the same scenario where the user actively chose to apply 3 category-based filters. (After the micro-optimization)
 
 ### Kotlin pre and post optimization:
 
