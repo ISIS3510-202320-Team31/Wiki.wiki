@@ -133,7 +133,7 @@ We can find the 3 features implemented by the team in Kotlin:
 
 # 5. Implement 6 new business questions
 
-### Kotlin  & Flutter:
+### Kotlin (left) & Flutter (right):
 
 ##### Type 2
 
