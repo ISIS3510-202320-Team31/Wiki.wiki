@@ -13,6 +13,10 @@
 <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/3707cb6b-f58b-4ed5-bbe1-5c800f592e02">
 <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2671e964-e74d-45dc-8d5d-b4d3be1d393b">
 
+2. The second aproach was to check the Memory use in the FlutterDevTools profiler. It was observed that our event filtering feature consistently exhibited memory leaks. Consequently, we undertook a code revision, shifting from the initial approach of concurrently maintaining events from five distinct categories. Instead, we implemented a more streamlined method wherein we retrieve event data only when necessary. Specifically, upon a user's selection of a filter type, we access stored events and present only those pertinent to the user's preference. This adjustment resulted in a substantial reduction in the frequency of Garbage Collector invocations, constituting a really good optimization.
+<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/3707cb6b-f58b-4ed5-bbe1-5c800f592e02">
+<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2671e964-e74d-45dc-8d5d-b4d3be1d393b">
+
 ### Kotlin pre and post optimization:
 
 1. The first micro-optimization strategy is to remove all unused imports in the application files with the purpose of not loading libraries or packages that will not be used later. Although the application already consumes a significant amount of memory, we can observe a minimal change when removing these imports, reducing the consumption from a little over 128MB to slightly less.
