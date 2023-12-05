@@ -53,9 +53,9 @@
 3. On the other hand, we modified the adapters by implementing weak references in them to reduce memory costs when refreshing the view while filtering events for each category. Before the implementation, every time we filtered by a category, there was a growing trend in consumption towards 200MB. However, upon implementation, we can eliminate that growing trend and see that the view is being recycled between the categories of the filter.
 
 <p align="center">
-  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/f9746ce5-b247-4271-a368-1d8a2936c396">
-  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/197fc329-2b48-495a-a12a-12bb57f4ec65">
-  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/5e4e93b5-5c66-4e01-9b6a-ffd25d0090cd">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/282cc9f0-d7d8-4f6d-8fe6-8dad2e565d3b">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/cbe67382-7f21-4a3f-9891-404179b23ae8">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/3ba98314-19e4-4d5f-937c-902eb3b1c934">
 </p>
 
 <p align="center">
