@@ -8,9 +8,9 @@
 
 # 2. Design, implement and justify micro-optimizations strategies
 
-### Flutter video Pre-optimization:
-
-### Flutter video Post-optimization:
+### Flutter pre and post optimization:
+1. The initial approach to micro-optimization involves eliminating any unused imports within the application files. The objective is to avoid loading unnecessary libraries or packages that won't be utilized later on  the view. The reduction in consumption is modest, decreasing from just above 90MB to slightly less.
+<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/3707cb6b-f58b-4ed5-bbe1-5c800f592e02">
 
 ### Kotlin pre and post optimization:
 
