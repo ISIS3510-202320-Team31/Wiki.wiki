@@ -74,6 +74,20 @@
 # 3. Implement 6 new features (videos)
 
 ### Flutter:
+We have 3 features implemented by Team Flutter:
+
+1. Filter events by category: In the first video we find the option on the home page to filter the events shown by the category to which they belong (Academico, sports, etc).
+2. Bee: This feature, although simple, is an implementation of multithreading with a graphical rendering update.
+3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
+
+<p align="center">
+  
+<img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/4d828d9c-fa39-4b90-a962-96b7a506e08e">
+<img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/ed7e35c8-b3b0-4137-9444-5807ac9fda5f">
+<img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/2c6e2993-db80-4a02-9ffa-7c9e8543fe11">
+
+</p>
+
 
 ### Kotlin:
 
