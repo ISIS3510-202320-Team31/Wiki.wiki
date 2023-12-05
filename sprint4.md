@@ -349,14 +349,15 @@ ECn 3
 > ## Kotlin
 There were 3 strategies that were implemented in Kotlin and used for multithreading purposes. They were employed in 3 different cases.
 1.	Coroutines with Dispatcher IO: This strategy utilizes the IO dispatcher to handle tasks involving input and output operations, such as network requests or file I/O. It ensures non-blocking execution of these operations, preventing thread blockages and maintaining application responsiveness during IO-bound tasks. In our case, the dispatcher IO was used to access the Room local database and make different operations.
-
+<p align="center">
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/fd650bf4-ae53-468d-9917-8d5fcc5230a2)
-
+</p>
 
 2.	Coroutines with Dispatcher Main: Tailored for the main thread, this strategy prevents UI freezing by enabling asynchronous operations without compromising user interface responsiveness. It's particularly useful for handling tasks associated with user interactions and contributes to creating smooth and interactive applications. In our case, the dispatcher Main is used in the Bee feature, when the user drags or touches the screen when the feature is active, the bee will follow the touches and change its position accordingly.
 
+<p align="center">
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/5f9a78c7-b603-45dd-a18d-c3c2845453a8)
-
+</p>
 
 3.	Suspend Functions: Suspend functions play a crucial role in the Kotlin multithreading model. Marked with "suspend," they execute long-running tasks asynchronously without blocking the calling thread. Suspend functions excel in scenarios like network requests and database queries, offering a seamless approach to writing responsive and efficient code. The suspend functions are used to be called inside the coroutines and have that multithreading aspect working properly.
 
@@ -402,7 +403,7 @@ In the resume event (onResume), the form information is retrieved from the cache
 Caching in Flutter was implemented with a global HashMap variable called "cache" which also provides a set of methods available in any place in the app, in order to allow its usage for general purposes along the app. This is the implementation of this variable and its service functions:
 
 <p align="center">
-  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/cba4eec6-c580-4fdd-aea4-38a5f4e05973">
+  <img width="60%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/cba4eec6-c580-4fdd-aea4-38a5f4e05973">
 </p>
 
 This variable is used on all the form views, which correspond to SignUp, LogIn, and EventCreate views, and it's used to both write and read information from Cache.
@@ -410,13 +411,13 @@ This variable is used on all the form views, which correspond to SignUp, LogIn, 
 For example, the information from the cache is read when the forms are first rendered, for example:
 
 <p align="center">
-  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/d0dcc9a0-15f0-4b35-912e-ee2bc3c861f0">
+  <img width="60%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/d0dcc9a0-15f0-4b35-912e-ee2bc3c861f0">
 </p>
 
 On the other hand, the form field information is saved to the cache every time that something is typed on the field; for this, every form field has its own "onChanged" method that writes the current data to the cache, and also validates that the data typed is valid, as shown in this "description" field:
 
 <p align="center">
-  <img width="40%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/39f18aa2-cd24-4834-b632-383dcea6b7e7">
+  <img width="60%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/39f18aa2-cd24-4834-b632-383dcea6b7e7">
 </p>
 
 Finally, when the operation is successful (either for SignUp, LogIn, EventCreate or EditEvent), the cache is flushed in order to avoid overwriting future data.
