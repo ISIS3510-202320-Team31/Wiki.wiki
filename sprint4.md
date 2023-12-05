@@ -120,10 +120,7 @@ We can find the 3 features implemented by the team in Kotlin:
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="27%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/72d1be01-c1df-4fda-8222-fc72f2ab083b">
 
-<p align="center">
 > The initial image showcases the "Top Creators" view, providing a visual representation of content creators' rankings. The subsequent image corresponds to the "Stats" view, presenting statistical insights. The third image captures the "Edit My Event" view, illustrating the interface for modifying a event I have previusly created.
-</p>
-
 
 # 5. Implement 6 new business questions
 
@@ -343,7 +340,7 @@ ECn 3
 | Storage Type | Room Database for local data storage. | 
 
 ### d. Specify what is your local storage strategy(ies).
-> Our strategy was saving the events information in local storage using _________ in Flutter , and Room and Encrypted SharedPreferences in kotlin.
+> Our approach involved the preservation of event information within local storage through the implementation of Encrypted SharedPreferences in the **Flutter** team. This strategy aimed to maintain the integrity and security of event data at the local level, ensuring expeditious access to the information upon the application's launch subsequent to event retrieval. To optimize application responsiveness, the team collectively adopted a "Cache then Network" methodology. In various views where event data is presented, such as the Feed, Historic Activities, Future Activities, and Events Created, the team elected to store the event information in SharedPreferences during a single instance, subsequently extracting or modifying it as needed. This approach contributes to the enhanced efficiency of the application.
 
 > In **kotlin** Room is excellent for managing structured and complex data, such as lists of events, personal information, or any other type of data that needs to be stored in a structured manner in a local database. You can define entities and use SQL queries to perform operations on the database. For this reason, we use it to handle most structures that need to be saved to manage eventual connectivity, such as feed events, activities, history, or created events. On the other hand, SharedPreferences is useful for storing simple data and application configuration, such as the user ID or user settings like usage time or information status. We specifically encrypt this data since it is sensitive information (Encrypted SharedPreferences).
 
