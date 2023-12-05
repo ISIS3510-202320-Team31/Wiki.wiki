@@ -362,6 +362,20 @@ There were 3 strategies that were implemented in Kotlin and used for multithread
 
 ![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/2875681d-413b-429f-84ef-555119cab868)
 
+> ## Flutter
+
+<p align="center">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/cbcbf31b-9cb3-40e3-bd78-ebba9ef089bd">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/a33252d4-742c-48b5-8640-5f855cc8f505">
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/48172cda-8ea3-4148-98a9-d8732ecaf67e">
+
+</p>
+
+| Strategy | Description |
+|---|---|
+| Async-await  | Async-await functions are a crucial part of modern programming languages because they enable asynchronous concurrency. This is really useful for us, developers, to write code that can efficiently manage time-consuming and non-blocking operations. In the context of Flutter, these functions are used to handle tasks such as network requests, repetitive tasks in the background, complex calculations, and other operations that may take time to complete. To make the Hive application always responsive and non-blocking, we use a lot of async-await operations to manage time-consuming tasks, such as saving data to local storage, retrieving data from local storage, making login and sign-up requests, and handling time conversions. |
+| Future | Future is really useful in Flutter because it handles asynchronous operations that take time to complete without blocking the main thread. In our implementation, we decided to use Future to declare lists of events, which retrieve the information of the events from local storage to show in the different views when the user does not have connectivity. This implementation is done three times: in the feed view to know all the available events, and in the Calendar view, which has a Future list to load the events from local storage that will occur in the future and those that have occurred in the past. |
+
 
 
 ### f. Specify what is your caching strategy(ies).
