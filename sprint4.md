@@ -93,11 +93,9 @@ We have 3 features implemented by Team Flutter:
 3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
 
 <p align="center">
-  
-<img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/4d828d9c-fa39-4b90-a962-96b7a506e08e">
-<img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/ed7e35c8-b3b0-4137-9444-5807ac9fda5f">
-<img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/bf739a04-d409-4458-895b-8816c2f7faf1">
-
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/f9746ce5-b247-4271-a368-1d8a2936c396">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/197fc329-2b48-495a-a12a-12bb57f4ec65">
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/5e4e93b5-5c66-4e01-9b6a-ffd25d0090cd">
 </p>
 
 
