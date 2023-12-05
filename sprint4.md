@@ -423,7 +423,7 @@ This variable is used on all the form views, which correspond to SignUp, LogIn, 
 For example, the information from the cache is read when the forms are first rendered, for example:
 
 <p align="center">
-  <img width="80%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/d0dcc9a0-15f0-4b35-912e-ee2bc3c861f0">
+  <img width="73%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69558777/d0dcc9a0-15f0-4b35-912e-ee2bc3c861f0">
 </p>
 
 On the other hand, the form field information is saved to the cache every time that something is typed on the field; for this, every form field has its own "onChanged" method that writes the current data to the cache, and also validates that the data typed is valid, as shown in this "description" field:
