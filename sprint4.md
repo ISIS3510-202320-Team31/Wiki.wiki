@@ -127,7 +127,8 @@ We can find the 3 features implemented by the team in Kotlin:
 
 <p align="center">
   <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/b700d16a-2d0e-4483-ba62-0aa0ff0de8415">
-<img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/38a0dfb2-f656-40ea-853c-b994b512f2ea">
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/38a0dfb2-f656-40ea-853c-b994b512f2ea">
 
 </p>
 
@@ -136,6 +137,9 @@ We can find the 3 features implemented by the team in Kotlin:
 
 <p align="center">
   <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/54ddf887-bce3-479a-afd3-af1a4de27ce8">
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/de031185-dbf2-44ed-8d5e-e00c2ea87037">
+
 </p>
 
 
@@ -144,6 +148,9 @@ We can find the 3 features implemented by the team in Kotlin:
 
 <p align="center">
   <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/93e67e79-4c4e-4cb6-99fe-191bd434d1ec">
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="45%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/7f858aa1-f0c6-4e52-b086-6ebebb95b22f">
+
 </p>
 
 
