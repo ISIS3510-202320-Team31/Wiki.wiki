@@ -349,19 +349,22 @@ ECn 3
 > ## Kotlin
 There were 3 strategies that were implemented in Kotlin and used for multithreading purposes. They were employed in 3 different cases.
 1.	Coroutines with Dispatcher IO: This strategy utilizes the IO dispatcher to handle tasks involving input and output operations, such as network requests or file I/O. It ensures non-blocking execution of these operations, preventing thread blockages and maintaining application responsiveness during IO-bound tasks. In our case, the dispatcher IO was used to access the Room local database and make different operations.
+
 <p align="center">
-![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/fd650bf4-ae53-468d-9917-8d5fcc5230a2)
+<img width="82%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/fd650bf4-ae53-468d-9917-8d5fcc5230a2">
 </p>
 
 2.	Coroutines with Dispatcher Main: Tailored for the main thread, this strategy prevents UI freezing by enabling asynchronous operations without compromising user interface responsiveness. It's particularly useful for handling tasks associated with user interactions and contributes to creating smooth and interactive applications. In our case, the dispatcher Main is used in the Bee feature, when the user drags or touches the screen when the feature is active, the bee will follow the touches and change its position accordingly.
 
 <p align="center">
-![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/5f9a78c7-b603-45dd-a18d-c3c2845453a8)
+<img width="82%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/5f9a78c7-b603-45dd-a18d-c3c2845453a8">
 </p>
 
 3.	Suspend Functions: Suspend functions play a crucial role in the Kotlin multithreading model. Marked with "suspend," they execute long-running tasks asynchronously without blocking the calling thread. Suspend functions excel in scenarios like network requests and database queries, offering a seamless approach to writing responsive and efficient code. The suspend functions are used to be called inside the coroutines and have that multithreading aspect working properly.
 
-![image](https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/2875681d-413b-429f-84ef-555119cab868)
+<p align="center">
+<img width="82%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/2875681d-413b-429f-84ef-555119cab868">
+</p>
 
 > ## Flutter
 
