@@ -93,8 +93,10 @@ We have 3 features implemented by Team Flutter:
 3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
 
 <p align="center">
-  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/f9746ce5-b247-4271-a368-1d8a2936c396"> &nbsp;&nbsp;&nbsp;
-  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/197fc329-2b48-495a-a12a-12bb57f4ec65"> &nbsp;&nbsp;&nbsp;
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/f9746ce5-b247-4271-a368-1d8a2936c396"> 
+  &nbsp;&nbsp;&nbsp;
+  <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/197fc329-2b48-495a-a12a-12bb57f4ec65"> 
+  &nbsp;&nbsp;&nbsp;
   <img width="33%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/5e4e93b5-5c66-4e01-9b6a-ffd25d0090cd">
 </p>
 
@@ -108,8 +110,10 @@ We can find the 3 features implemented by the team in Kotlin:
 3. Edit my event: In the third video we show how from the section my events we can modify the information previously placed.
 
 <p align="center">
-  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c32d93bb-e17f-40d8-b6e5-b746adcceb6d"> &nbsp;&nbsp;&nbsp;
-  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/86bec357-ac54-4afd-8ae0-45db92d5536b"> &nbsp;&nbsp;&nbsp;
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/c32d93bb-e17f-40d8-b6e5-b746adcceb6d"> 
+  &nbsp;&nbsp;&nbsp;
+  <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/86bec357-ac54-4afd-8ae0-45db92d5536b"> 
+  &nbsp;&nbsp;&nbsp;
   <img width="23%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/74617788/96de5902-6aaa-4ea4-9e75-d46ec587d532">
 </p>
 
