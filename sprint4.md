@@ -401,7 +401,7 @@ In the resume event (onResume), the form information is retrieved from the cache
 <img width="82%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/69610928/63260429-4741-46ba-b4af-7151d8d12562">
 </p>
 
-## Flutter:
+> ## Flutter:
 
 Caching in Flutter was implemented with a global HashMap variable called "cache" which also provides a set of methods available in any place in the app, in order to allow its usage for general purposes along the app. This is the implementation of this variable and its service functions:
 
