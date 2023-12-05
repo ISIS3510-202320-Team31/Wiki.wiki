@@ -114,6 +114,11 @@ We can find the 3 features implemented by the team in Kotlin:
 
 ### Kotlin  & Flutter:
 
+<img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/78125453/b700d16a-2d0e-4483-ba62-0aa0ff0de8415">
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/c09c8ac7-cdd3-4737-8c1d-00103f0e4778">
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="25%" src="https://github.com/ISIS3510-202320-Team31/Wiki/assets/66848068/38a0dfb2-f656-40ea-853c-b994b512f2ea">
 
 
 # 5. Implement 6 new business questions
